@@ -623,7 +623,39 @@
     {
       "category": "Banking & Money",
       "date": "2026-11-29"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "Positive Life",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "Joy",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-11-30"
     }
   ],
-  "last_updated": "2026-11-29T17:24:34.974665"
+  "last_updated": "2026-11-30T21:54:45.693598"
 }
