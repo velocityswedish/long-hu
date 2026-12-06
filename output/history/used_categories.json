@@ -783,7 +783,39 @@
     {
       "category": "Wisdom",
       "date": "2026-12-05"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Happiness",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Cultural Traditions",
+      "date": "2026-12-06"
     }
   ],
-  "last_updated": "2026-12-05T17:41:43.015523"
+  "last_updated": "2026-12-06T17:38:35.285552"
 }
