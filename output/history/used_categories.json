@@ -1007,7 +1007,39 @@
     {
       "category": "Cultural Traditions",
       "date": "2026-12-13"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-14"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2026-12-14"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-14"
+    },
+    {
+      "category": "Meeting People & Greetings",
+      "date": "2026-12-14"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-14"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-14"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-14"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2026-12-14"
     }
   ],
-  "last_updated": "2026-12-13T00:50:19.608622"
+  "last_updated": "2026-12-14T00:27:01.570278"
 }

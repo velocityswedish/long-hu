@@ -20399,7 +20399,399 @@
       "transliteration": "BE-sé-gi-thek a karacsonyi FOzesbe?",
       "category": "Cultural Traditions",
       "generated_at": "2026-12-13T00:50:19.590495"
+    },
+    {
+      "english": "This is seriously frustrating, honestly.",
+      "hungarian": "Ez most komolyan frusztráló, őszintén.",
+      "transliteration": "Ez MOST komolyan FRUSZTRÁLÓ, Őszintén.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "I’m not judging, just saying.",
+      "hungarian": "Nem ítélkezem, csak mondom.",
+      "transliteration": "Nem ITÉLKEZEM, csak MONDOM.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Let’s keep it casual, okay?",
+      "hungarian": "Maradjunk laza, jó?",
+      "transliteration": "MARADJUNK LAZA, jó?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "I’m done arguing about this.",
+      "hungarian": "Ennek a vitának vége.",
+      "transliteration": "Ennek A VITÁNAK VÉGE.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "That’s not what I heard.",
+      "hungarian": "Nem ezt hallottam én.",
+      "transliteration": "Nem EZT hallottam én.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Give me a straight answer.",
+      "hungarian": "Mondd ki egyenesen.",
+      "transliteration": "MONDD KI EGYENESEN.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "I’m running late again.",
+      "hungarian": "Megint késésben vagyok.",
+      "transliteration": "Megint KÉSÉSben VAGYOK.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Can I get an extra napkin?",
+      "hungarian": "Kaphatok még egy plusz szalvétát?",
+      "transliteration": "KapHAtok méG még egy PLoSZ szalVÉtát?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Is the Wi‑Fi working right now?",
+      "hungarian": "Most működik a WiFi itt?",
+      "transliteration": "Most MŰkÖdik a WiFi Itt?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Where do I order from?",
+      "hungarian": "Hol lehet rendelni?",
+      "transliteration": "Hol leHet renDELni?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Do you have a kids drink?",
+      "hungarian": "Van gyerekeknek ital is?",
+      "transliteration": "VAn gyeRekeknek iTal is?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Can I try a smaller size?",
+      "hungarian": "Kérhetek kisebb adagban?",
+      "transliteration": "KÉrhetek kiSEbb aDagban?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "What time do you restock pastries?",
+      "hungarian": "Mikor hozátok ki újra a pékárut?",
+      "transliteration": "MIkor HOzzátok ki újRA a péKáRUt?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Is there a vegan cake today?",
+      "hungarian": "Van vegán sütemény ma?",
+      "transliteration": "VAn veGÁn süTeMÉny MA?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "I want a full-body workout today",
+      "hungarian": "Teljes testedzést szeretnék ma.",
+      "transliteration": "Teljes testEDzest szERetnek ma.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Can you recommend a good class?",
+      "hungarian": "Melyik edzést ajánlod kezdésnek?",
+      "transliteration": "Melyik EDzest ajANlod KEzdesnek?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "How often should I stretch?",
+      "hungarian": "Milyen gyakran nyújtsak?",
+      "transliteration": "Milyen GYAkran NYUjtsak?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Is there a quiet corner to stretch?",
+      "hungarian": "Van csendes rész nyújtásra?",
+      "transliteration": "Van CSendes RESz nyujTASra?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "I’d like water and a towel",
+      "hungarian": "Kérhetnék egy vizet és egy törölközőt?",
+      "transliteration": "KERhetnék egy VIZet es egy torOKOZOt?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Where’s the free weights area?",
+      "hungarian": "Hol vannak a szabad súlyok?",
+      "transliteration": "Hol vanNAk a SZaBAD suLYok?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Do you have a mat I can borrow?",
+      "hungarian": "Le tudok venni egy jógamát a kölcsönzőből?",
+      "transliteration": "Le tudok venni egy JOGaMAT a kolCSONzobol?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Hi, I’m really glad we met.",
+      "hungarian": "Szia, nagyon örülök, hogy találkoztunk.",
+      "transliteration": "SZI-a, NAgyon URülök, hogy TA-lál-koztunk.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "I’m happy to meet you at last.",
+      "hungarian": "Örülök, hogy végre személyesen találkozunk.",
+      "transliteration": "ÖRülök, hogy VÉGRE SZEmélyesen TA-lál-ko-zunk.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "What’s your favorite part of today?",
+      "hungarian": "Mi volt ma a kedvenc részed eddig?",
+      "transliteration": "MI volt ma a KE-dvenc RÉ-szed E-dig?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Thanks, you made me feel welcome.",
+      "hungarian": "Köszönöm, hogy befogadtál, és jól éreztem magam.",
+      "transliteration": "KÖszö-nöm, hogy BE-fogtál, és JÓl ÉR-zem ma-gam.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "That’s a great question, tell me more.",
+      "hungarian": "Ez jó kérdés, mesélj még róla.",
+      "transliteration": "EZ JO kérdés, ME-sélj még RÓ-la.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "So, what do you enjoy most?",
+      "hungarian": "Na, mi az, amit a legjobban szeretsz?",
+      "transliteration": "NA, MI az, a-mit a LEgjobban SZERetsz?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "I noticed your smile, it’s genuine.",
+      "hungarian": "Feltűnt a mosolyod, igazán őszinte.",
+      "transliteration": "FELtűnt a MO-so-lyod, IGA-zán ŐSZin-te.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Can I get a different color?",
+      "hungarian": "Meg tudom nézni más színben is?",
+      "transliteration": "Meg tudom NÉZNI más SZÍNBEN is?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Do you have it in my size?",
+      "hungarian": "Megvan a megfelelő méretben?",
+      "transliteration": "Meg VAN a MEGFELELŐ MÉRETben?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "What brands are actually in stock?",
+      "hungarian": "Mely márkák vannak raktáron?",
+      "transliteration": "MEly MÁRKÁK VAnnak RAKtáron?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Is this price for one item only?",
+      "hungarian": "Ez az ár csak egy darabra vonatkozik?",
+      "transliteration": "EZ az ÁR csak EGY darabra VONATkozik?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Do I need to buy extra accessories?",
+      "hungarian": "Kell hozzá külön tartozék is?",
+      "transliteration": "Kell HOZZÁ küLÖN TARTOZÉK is?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Does it come with batteries included?",
+      "hungarian": "Benne vannak az elemek is a csomagban?",
+      "transliteration": "BEnne VAnnak az ELEMek is a CSOMAGban?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Can I reserve it for tonight?",
+      "hungarian": "El tudnák ezt foglalni estére?",
+      "transliteration": "El TUDNÁK ezt FOGLALNI esTÉre?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Do you accept foreign currency here?",
+      "hungarian": "Elfogadtok külföldi pénznemet itt?",
+      "transliteration": "Elfogadtok KÜLFÖLDI pénznemet I T T?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "What is the exchange rate right now?",
+      "hungarian": "Mennyi most az árfolyam?",
+      "transliteration": "Menni MOST az ÁRFOLYAM?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Can I pay in euros instead?",
+      "hungarian": "Tudok euróban fizetni?",
+      "transliteration": "TUDok EURÓban FIZetni?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "How do I add money to my account?",
+      "hungarian": "Hogyan tudok pénzt feltölteni a számlámra?",
+      "transliteration": "Hogyan TUDok pénzt FELtölteni a SZÁMLÁmra?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "I want to make a cash deposit slip.",
+      "hungarian": "Szeretnék készpénz-befizetési bizonylatot kérni.",
+      "transliteration": "SzeREtnék KÉSZpénz-befizetési bioNYLAtot KÉrni.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Can I get cash from my card now?",
+      "hungarian": "Most tudok készpénzt felvenni a kártyámmal?",
+      "transliteration": "Most TUDok KÉszpénzt FELvenni a KÁrtyámmal?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "What’s the daily ATM limit here?",
+      "hungarian": "Mekkora a napi ATM-limite itt?",
+      "transliteration": "MEkkora a NAPI ATM-liMITE itt?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Home is my happy place.",
+      "hungarian": "Az otthonom a boldog helyem.",
+      "transliteration": "Az otthonom a boldog helyem.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "I made extra coffee for you.",
+      "hungarian": "Készítettem neked is egy kis extra kávét.",
+      "transliteration": "Kesztittem neked is egy kis EXtra kavét.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Can you watch the baby for ten?",
+      "hungarian": "Meg tudod nézni a babát tíz percre?",
+      "transliteration": "Meg tudod NÉZni a baBÁT tiz percre?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "We need to buy milk today.",
+      "hungarian": "Ma vennünk kell tejet.",
+      "transliteration": "Ma VE-nünk kell TEjet.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Let’s clean the living room together.",
+      "hungarian": "Takarítsuk ki együtt a nappalit.",
+      "transliteration": "TAka-rítsuk ki EGYütt a NAPPalit.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "Dinner is in the oven, be ready.",
+      "hungarian": "A vacsora a sütőben van, készülj.",
+      "transliteration": "A VACSoRA a sütőben VAN, KÉszülj.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "I’ll hang up your coat now.",
+      "hungarian": "Rádobom a kabátodat a fogasra, mindjárt.",
+      "transliteration": "Ra-dobom a KABÁtodat a FOGASra, mindjárt.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "I name the feeling, then breathe.",
+      "hungarian": "Megnevezem az érzést, aztán veszek egy levegőt.",
+      "transliteration": "Megnevezem az erzeszt, aztan veszek egy levegot",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "I do one tiny thing immediately.",
+      "hungarian": "Most azonnal megteszek egy pici lépést.",
+      "transliteration": "Most azonnal megteszek egy pici lepest",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "I clean up one small decision.",
+      "hungarian": "Rendet rakok egy apró döntésben.",
+      "transliteration": "Rendet rakok egy apro dontesben",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "I celebrate effort, not only results.",
+      "hungarian": "Az erőfeszítést ünnepelem, nem csak az eredményt.",
+      "transliteration": "Az erofeszitest unnepelem, nem csak az eredmenyt",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "I let my day be messy sometimes.",
+      "hungarian": "Néha megengedem, hogy kicsit rendetlen legyen a napom.",
+      "transliteration": "Nehna megengedem, hogy kicsit rendetlen legyen a napom",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "I choose one deadline I can trust.",
+      "hungarian": "Választok egy olyan határidőt, amiben bízni tudok.",
+      "transliteration": "Valasztok egy olyan hataridot, amiben bizni tudok",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-14T00:27:01.552004"
+    },
+    {
+      "english": "I learn a skill, not perfect control.",
+      "hungarian": "Egy készséget tanulok, nem a tökéletes irányítást keresem.",
+      "transliteration": "Egy keszseget tanulok, nem a tokeletes iranyitast keresem",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-14T00:27:01.552004"
     }
   ],
-  "last_updated": "2026-12-13T00:50:19.590495"
+  "last_updated": "2026-12-14T00:27:01.552004"
 }
