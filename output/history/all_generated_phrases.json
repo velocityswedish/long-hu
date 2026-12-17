@@ -21967,7 +21967,399 @@
       "transliteration": "A ZAVARODOTTSÁGOT vilagos KÖVETKEZŐ LÉPÉSRE váltom.",
       "category": "Growth",
       "generated_at": "2026-12-16T19:16:25.279370"
+    },
+    {
+      "english": "Happy anniversary, cheers to you tonight",
+      "hungarian": "Boldog évfordulót, egészségedre ma este!",
+      "transliteration": "Boldog évfordulót, EGÉSZSÉGEDRE ma este!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "I brought snacks for movie night, too",
+      "hungarian": "Hoztaam pár falatot a filmszerű estére is.",
+      "transliteration": "HOZTAM pár falatot a filmszerű estére is.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Where do I park for the party?",
+      "hungarian": "Hol tudok parkolni a bulihoz?",
+      "transliteration": "Hol TUDOK parkolni a bulihoz?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Let me help with the guest list",
+      "hungarian": "Segítek a vendégek számolásában, ha gondolod.",
+      "transliteration": "SEGiTEK a vendégek SZÁMOLÁSÁBAN, ha gondolod.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Do you want a themed dress code?",
+      "hungarian": "Szeretnél esetleg valamilyen jelmezes dresszkódot?",
+      "transliteration": "SZERETNÉL esetleg valamilyen jelmezes DRESSZKÓDOT?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "The host looks amazing, everything is ready",
+      "hungarian": "Annyira jól áll a házigazda, minden kész van.",
+      "transliteration": "Annyira JÓL áll a házigazda, MINDEN kész van.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "I can bring ice cream for dessert",
+      "hungarian": "Hozhatok fagyit a desszerthez, ha szeretnéd.",
+      "transliteration": "HOZHATOK FAGYIT a desszerthez, ha SZERETNÉD.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Start messy, finish strong today.",
+      "hungarian": "Kezdd el kicsit koszosan, és fejezd be ma erősen.",
+      "transliteration": "KEZDD el kicsit KOSZOSan, és FEJEZD be MA ERŐsen.",
+      "category": "Motivation",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Make it doable, not dramatic.",
+      "hungarian": "Tedd megvalósíthatóvá, ne drámaivá.",
+      "transliteration": "Tedd MEGVALÓSÍTHATÓvá, ne DRÁMAivá.",
+      "category": "Motivation",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Tell yourself, do one thing now.",
+      "hungarian": "Mondd magadnak, csináld meg most egyetlen dolgot.",
+      "transliteration": "MONDD magadnak, CSINÁLD meg MOST egyetlen DOLGOT.",
+      "category": "Motivation",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Keep the promise you just made.",
+      "hungarian": "Tartsd meg azt az ígéretet, amit most mondtál.",
+      "transliteration": "TARTSD meg azt az ÍGÉRETET, amit MOST mondtál.",
+      "category": "Motivation",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Motivation follows action, not waits.",
+      "hungarian": "A motiváció az akció után jön, nem előtte vár.",
+      "transliteration": "A MOTIVÁCIÓ az AKCIÓ után JÖN, nem ELŐTTE vár.",
+      "category": "Motivation",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Choose the hardest easy first.",
+      "hungarian": "Válaszd az első könnyen elkezdhető legnehezebbet.",
+      "transliteration": "VÁLASZD az első KÖNNYEN elkezdhető LEGNehézbbet.",
+      "category": "Motivation",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Lower the bar, raise the reps.",
+      "hungarian": "Csökkentsd a lécet, emeld a ismétléseket.",
+      "transliteration": "CSÖKKENTSd a LÉCET, emeld a ISMÉTLÉSEKET.",
+      "category": "Motivation",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Hope helps me stand up again",
+      "hungarian": "A remény segít újra felállni.",
+      "transliteration": "A REMÉNY segít ÚJra felállni.",
+      "category": "Hope",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "I hope for honest answers tonight",
+      "hungarian": "Ma este őszinte válaszokban reménykedem.",
+      "transliteration": "Ma ESTE őszinte VÁLASZOKban RÉMÉNYkedem.",
+      "category": "Hope",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Hope keeps my plans flexible",
+      "hungarian": "A remény rugalmasan tartja a terveimet.",
+      "transliteration": "A REMÉNY RUGALMASan tartja a TERVEIMET.",
+      "category": "Hope",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "I let hope calm my breathing",
+      "hungarian": "Megnyugtat, ha a remény a légzésemet csillapítja.",
+      "transliteration": "MEGnyugtat, ha a REMÉNY a LÉGZésemet CSILLAPítja.",
+      "category": "Hope",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Hope says, call someone today",
+      "hungarian": "A remény azt suttogja, hívj fel valakit ma.",
+      "transliteration": "A REMÉNY azt SUTtyogja, HÍVj fel VALakit ma.",
+      "category": "Hope",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "I can hope and still be realistic",
+      "hungarian": "Lehet reményem, és közben reális maradok.",
+      "transliteration": "Lehet REMÉNYem, és KÖZben REÁlis maradok.",
+      "category": "Hope",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Hope helps me choose kindness first",
+      "hungarian": "A reményben az jut eszembe, legelőször legyek kedves.",
+      "transliteration": "A REMÉNYben az JUT eszembe, legELŐször legyek KEDeS.",
+      "category": "Hope",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "I need a meeting room for one hour",
+      "hungarian": "Egy órára kérek egy tárgyalót, kérlek.",
+      "transliteration": "Egy Órára kérek egy TÁRGYALÓT, kérlek.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Who owns this project plan?",
+      "hungarian": "Ki felel ezért a projekttervért?",
+      "transliteration": "Ki FELEL ezért a projekttervért?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Can you add me to the thread?",
+      "hungarian": "Felveszel a beszélgetésbe, kérlek?",
+      "transliteration": "FelVeszEL a BESZÉLGETÉSBE, kérlek?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "I can’t find the latest version",
+      "hungarian": "Nem találom a legújabb verziót.",
+      "transliteration": "Nem TAlálom a legÚJABB VERZIÓT.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Please put this on my desk",
+      "hungarian": "Tennéd ezt a dolgot az asztalomra, kérlek?",
+      "transliteration": "TENnéd ezt a dolgot az ASZtalomra, kérlek?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Where do I request office supplies?",
+      "hungarian": "Hol kell irodaszert igényelni?",
+      "transliteration": "Hol kell iroDASZert IGÉnyelni?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "I need to print two sided copies",
+      "hungarian": "Kinyomtathatnád kétoldalasra?",
+      "transliteration": "KinyOMtathatnád KÉToldalasra?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "I’m calling about the package",
+      "hungarian": "Azért hívlak, mert a csomagról van szó.",
+      "transliteration": "Azért HÍVlak, mert a csomagról van szó.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Did you receive my voicemail?",
+      "hungarian": "Megkaptad a hangpostámat?",
+      "transliteration": "Megkaptad a HANGpostámat?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "I’ll text you a screenshot",
+      "hungarian": "Küldök egy képernyőképet üzenetben.",
+      "transliteration": "Küldök egy képernyőkEPet üzenetben.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Please don’t call me after 8",
+      "hungarian": "Kérlek, ne hívj nyolc után.",
+      "transliteration": "Kérlek, ne hívj NYOLC után.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "I have a quick update for you",
+      "hungarian": "Van egy gyors frissítésem számodra.",
+      "transliteration": "Van egy GYORS frissítésem számodra.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Let me know if it works",
+      "hungarian": "Szólj, ha működik.",
+      "transliteration": "Szólj, ha MŰködik.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "I’m stepping out, call later",
+      "hungarian": "Most kimegyek, később hívj.",
+      "transliteration": "Most KIMeGyek, KÉsőbb hívj.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "I let silence do its work.",
+      "hungarian": "Hagyom, hogy a csend elvégezze a dolgát.",
+      "transliteration": "Hagyom, hogy a csend elvegzi a dolgát.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "I soften my stare, not my will.",
+      "hungarian": "Lágyabb tekintettel maradok, de nem adom fel.",
+      "transliteration": "Lágyabb TEKINTETTEL maradok, de nem ADOM fel.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "I unclutter my day with one step.",
+      "hungarian": "Egy lépéssel rendet csinálok ma.",
+      "transliteration": "Egy LÉPÉSsel rendet csinálok MA.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Let my breathing be my anchor.",
+      "hungarian": "A lélegzetem legyen a horgonyom.",
+      "transliteration": "A léLEGzetem legyen a HORGonyom.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "I can be imperfect and calm.",
+      "hungarian": "Lehetek tökéletlen is, és közben nyugodt.",
+      "transliteration": "Lehetek TÖKéletlen is, és közben NYUgodt.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "I release the need to explain.",
+      "hungarian": "Elengedem, hogy mindent meg kell magyaráznom.",
+      "transliteration": "ELengedem, hogy mindent meg KELL magyaráznom.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "I make room for what is.",
+      "hungarian": "Helyet adok annak, ami van.",
+      "transliteration": "HELYet adok ANNAK, ami VAN.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Is there a guest laundry service?",
+      "hungarian": "Van vendégek számára mosodai szolgáltatás?",
+      "transliteration": "Van vendegek szamara mosodai szolgal-tatas?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Where can I store my suitcase?",
+      "hungarian": "Hol tudom leadni a bőröndömet?",
+      "transliteration": "Hol tudom leadni a borondomet?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Do you have rooms for non-smokers?",
+      "hungarian": "Vannak nemdohányzó szobák?",
+      "transliteration": "Vannak nemdohanyozo szobak?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Can I request a late-night tea?",
+      "hungarian": "Kaphatok este egy csésze teát?",
+      "transliteration": "Kaphatok este egy csesze te-at?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Is there a restaurant on site?",
+      "hungarian": "Van a szállodában étterem?",
+      "transliteration": "Van a szallo-daban etterem?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "What time does breakfast stop?",
+      "hungarian": "Meddig tart a reggeli?",
+      "transliteration": "Meddig tart a reggeli?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Do you offer room service?",
+      "hungarian": "Megoldható szobaszerviz is?",
+      "transliteration": "Megoldhato szobaszerviz is?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Today, balance my attention carefully.",
+      "hungarian": "Ma figyeljem tudatosan, hogy minden egyensúlyban legyen.",
+      "transliteration": "Ma figyeljem TUDATOSAN, hogy minDEN EGYENSÚLYBAN leGYeN.",
+      "category": "Balance",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Pause, then reset your tempo.",
+      "hungarian": "Állj meg egy pillanatra, és állítsd be újra a tempót.",
+      "transliteration": "ÁLLJ meg EGY pillanatra, és ÁLLÍtsd be úJRA a TEMpót.",
+      "category": "Balance",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "I loosen my shoulders, just slightly.",
+      "hungarian": "Picit lazítsd el a vállad, és máris könnyebb lesz.",
+      "transliteration": "PICCIT laZÍTSd el a VÁLLad, és MÁRis könyebb lesz.",
+      "category": "Balance",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Look up, breathe, then continue.",
+      "hungarian": "Nézz fel, vegyél egy levegőt, aztán folytasd.",
+      "transliteration": "NÉZZ fel, veGYÉL EGY leVEGőt, aztán FOLytd.",
+      "category": "Balance",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "I choose one direction, slowly.",
+      "hungarian": "Egy irányba megyek tovább, lassan, de biztosan.",
+      "transliteration": "Egy Irányba meGYek toVÁBB, LAssan, de BIZtoSan.",
+      "category": "Balance",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "Switch from rushing to steady.",
+      "hungarian": "Lassíts, és ne kapkodj, legyen meg a ritmusod.",
+      "transliteration": "LASsíts, és ne KAPkodj, leGYeN meg a RITmuSod.",
+      "category": "Balance",
+      "generated_at": "2026-12-17T15:34:30.631283"
+    },
+    {
+      "english": "I stop multitasking, for a minute.",
+      "hungarian": "Csak egy dologra figyelek most, egy percre.",
+      "transliteration": "CSAK egy DOLOGra fiGYElek most, egy PERcre.",
+      "category": "Balance",
+      "generated_at": "2026-12-17T15:34:30.631283"
     }
   ],
-  "last_updated": "2026-12-16T19:16:25.279370"
+  "last_updated": "2026-12-17T15:34:30.631283"
 }
