@@ -1,4 +1,4 @@
-"""Designed 1280x720 YouTube thumbnails with six layouts and daily rotation."""
+"""1280x720 YouTube thumbnails in the day's theme (scene/thumb.html): five hook layouts, one picked per day."""
 
 from __future__ import annotations
 
@@ -14,15 +14,14 @@ from engine import renderer
 
 THUMB_WIDTH = 1280
 THUMB_HEIGHT = 720
-VARIANT_COUNT = 6
+VARIANT_COUNT = 5
 
 LAYOUT_LABELS = [
-    "Cream hero",
-    "White card",
-    "Accent split",
-    "Full colour",
-    "Speech bubble",
-    "Night split",
+    "Big number hook",
+    "How do you say...?",
+    "Speak + topic",
+    "Can you say this?",
+    "Most useful phrases",
 ]
 
 HOOKS = (
@@ -33,7 +32,7 @@ HOOKS = (
 
 
 def _thumb_uri() -> str:
-    return (config.BASE_DIR / "thumbnail" / "index.html").resolve().as_uri()
+    return (config.SCENE_DIR / "thumb.html").resolve().as_uri()
 
 
 def _score(phrase: dict) -> float:
@@ -118,55 +117,51 @@ def build_data(chapters: list, timeline: dict, seed: int | None = None) -> dict:
             "minutes": minutes,
         },
         "heroes": pick_heroes(chapters, VARIANT_COUNT, seed),
+        "chapters": [{"english": c["english"], "icon": c["icon"], "accent": c["accent"]} for c in chapters],
     }
 
 
 def render_thumbnails(chapters: list, timeline: dict, lesson_dir: Path, seed: int | None = None) -> dict:
     data = build_data(chapters, timeline, seed)
+    theme = timeline.get("theme") or config.theme_for()[1]
     out_dir = lesson_dir / "thumbnails"
     out_dir.mkdir(parents=True, exist_ok=True)
 
     variants = []
     with sync_playwright() as pw:
         browser = renderer._launch(pw)
-        page = browser.new_page(
-            viewport={"width": THUMB_WIDTH, "height": THUMB_HEIGHT},
-            device_scale_factor=2,
-        )
+        page = browser.new_page(viewport={"width": THUMB_WIDTH, "height": THUMB_HEIGHT}, device_scale_factor=2)
         page.add_init_script("window.__THUMB__ = " + json.dumps(data, ensure_ascii=False) + ";")
         page.goto(_thumb_uri(), wait_until="load")
-
-        for i in range(len(data["heroes"])):
-            page.evaluate("i => window.renderThumb(i)", i)
+        page.wait_for_function("window.thumbBoot === true", timeout=60000)
+        for i in range(VARIANT_COUNT):
+            page.evaluate("([i, t]) => window.renderThumb(i, t)", [i, theme])
             page.wait_for_function("window.thumbReady === true", timeout=60000)
             png = out_dir / f"thumb_{i + 1:02d}.png"
             page.screenshot(path=str(png), type="png")
-            img = Image.open(png).convert("RGB").resize((THUMB_WIDTH, THUMB_HEIGHT), Image.LANCZOS)
             jpg = out_dir / f"thumb_{i + 1:02d}.jpg"
-            img.save(jpg, "JPEG", quality=93)
+            Image.open(png).convert("RGB").resize((THUMB_WIDTH, THUMB_HEIGHT), Image.LANCZOS).save(jpg, "JPEG", quality=93)
             png.unlink()
             variants.append(str(jpg))
-            print(f"      thumb {i + 1}/{len(data['heroes'])} · {LAYOUT_LABELS[i]}")
+            print(f"      thumb {i + 1}/{VARIANT_COUNT} · {LAYOUT_LABELS[i]} · {theme}")
         browser.close()
 
     contact = out_dir / "contact.jpg"
-    cols, rows = 3, 2
     cell_w, cell_h = THUMB_WIDTH // 2, THUMB_HEIGHT // 2
-    sheet = Image.new("RGB", (cell_w * cols, cell_h * rows), "#FFFFFF")
-    for i, path in enumerate(variants[: cols * rows]):
-        im = Image.open(path).resize((cell_w, cell_h), Image.LANCZOS)
-        sheet.paste(im, ((i % cols) * cell_w, (i // cols) * cell_h))
+    sheet = Image.new("RGB", (cell_w * len(variants), cell_h), "#FFFFFF")
+    for i, path in enumerate(variants):
+        sheet.paste(Image.open(path).resize((cell_w, cell_h), Image.LANCZOS), (i * cell_w, 0))
     sheet.save(contact, "JPEG", quality=92)
 
     day = int(seed if seed is not None else datetime.now().strftime("%Y%m%d"))
-    selected = day % max(1, len(variants))
+    selected = (datetime.strptime(str(day), "%Y%m%d").toordinal() // len(config.THEMES)) % len(variants)
     picked = lesson_dir / "thumbnail.jpg"
     Image.open(variants[selected]).convert("RGB").save(picked, "JPEG", quality=94)
 
     return {
         "picked": str(picked),
         "selected": selected + 1,
-        "layout": LAYOUT_LABELS[selected],
+        "layout": f"{LAYOUT_LABELS[selected]} · {theme}",
         "variants": variants,
         "contact": str(contact),
         "heroes": data["heroes"],

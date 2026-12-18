@@ -49,6 +49,7 @@ LANGUAGE = {'code': 'hu',
  'flag': 'hu',
  'greeting': 'Szia!',
  'encouragement': 'Kiváló!',
+ 'praise': ['Nagyon jó!', 'Szuper!', 'Tökéletes!', 'Bravó!', 'Kiváló!', 'Pontosan!'],
  'rtl': False,
  'char_tiles': False,
  'script_font': '',
@@ -113,6 +114,25 @@ CATEGORY_NAMES = list(CATEGORIES.keys())
 AI_MODEL = os.getenv("AI_MODEL", "openai/gpt-5.4-nano")
 AI_FALLBACK_MODEL = os.getenv("AI_FALLBACK_MODEL", "gemini-fast")
 POLLINATIONS_API_KEY = os.getenv("POLLINATIONS_API_KEY", "")
+
+# ---------------------------------------------------------------- daily look
+# Twenty illustrated worlds (scene/worlds*.js), one per day in this order. VELO_THEME=<name> forces one.
+THEMES = [
+    "meadow", "fiesta", "beach", "snow", "sunset", "ocean", "garden", "space", "autumn", "clay",
+    "sakura", "jungle", "candy", "aurora", "balloons", "lanterns", "lavender", "rain", "castle", "city",
+]
+
+
+def theme_for(day=None):
+    """(index, name) of the theme for a date; rotates through THEMES day by day."""
+    from datetime import date as _date
+    forced = os.getenv("VELO_THEME", "").strip().lower()
+    if forced in THEMES:
+        return THEMES.index(forced), forced
+    d = day or _date.today()
+    i = d.toordinal() % len(THEMES)
+    return i, THEMES[i]
+
 
 # ---------------------------------------------------------------- timing (seconds)
 

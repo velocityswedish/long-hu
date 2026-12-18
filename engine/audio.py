@@ -72,19 +72,26 @@ def _add(out: np.ndarray, sig: np.ndarray, t0: float, gain: float = 1.0, pan: fl
     out[i0:i1, 1] += right
 
 
-def synth_music(duration: float) -> np.ndarray:
+MUSIC_VARIANTS = [  # (transpose, bpm, progression) - one per daily theme
+    (0, 80, 0), (2, 86, 1), (-3, 78, 2), (5, 76, 0), (-2, 82, 2),
+    (3, 74, 1), (-5, 84, 0), (1, 78, 2), (-4, 80, 1), (4, 82, 0),
+]
+PROGRESSIONS = [
+    [[48, 55, 59, 64], [45, 52, 55, 60], [41, 48, 52, 57], [43, 50, 53, 59]],   # I vi IV V
+    [[48, 55, 60, 64], [43, 50, 55, 59], [45, 52, 57, 60], [41, 48, 53, 57]],   # I V vi IV
+    [[41, 48, 53, 57], [43, 50, 55, 59], [48, 55, 60, 64], [45, 52, 57, 60]],   # IV V I vi
+]
+
+
+def synth_music(duration: float, variant: int = 0) -> np.ndarray:
     n = int(duration * SR)
     out = np.zeros((n, 2), dtype=np.float32)
-    bpm = 80.0
+    shift, bpm, prog = MUSIC_VARIANTS[variant % len(MUSIC_VARIANTS)]
+    bpm = float(bpm)
     beat = 60.0 / bpm
     bar = beat * 4
     eighth = beat / 2
-    progression = [
-        [48, 55, 59, 64],
-        [45, 52, 55, 60],
-        [41, 48, 52, 57],
-        [43, 50, 53, 59],
-    ]
+    progression = [[note + shift for note in chord] for chord in PROGRESSIONS[prog]]
     pattern = [0, 2, 1, 3, 2, 1, 0, 2]
     rng = np.random.default_rng(17)
     bars = int(math.ceil(duration / bar))
@@ -105,10 +112,12 @@ def synth_music(duration: float) -> np.ndarray:
     return out
 
 
-def _music_loop() -> np.ndarray:
-    loop_n = int(MUSIC_LOOP * SR)
+def _music_loop(variant: int = 0) -> np.ndarray:
+    bpm = MUSIC_VARIANTS[variant % len(MUSIC_VARIANTS)][1]
+    loop_s = (60.0 / bpm) * 4 * 8  # eight whole bars so the loop seam lands on a bar line
+    loop_n = int(loop_s * SR)
     fade_n = int(0.4 * SR)
-    music = synth_music(MUSIC_LOOP + 0.4)
+    music = synth_music(loop_s + 0.4, variant)
     loop = music[:loop_n].copy()
     head = music[:fade_n]
     tail = music[loop_n:loop_n + fade_n]
@@ -117,86 +126,101 @@ def _music_loop() -> np.ndarray:
     return loop
 
 
-def _sfx_pop() -> np.ndarray:
-    dur = 0.18
+def _soft(t: np.ndarray, attack: float = 0.004) -> np.ndarray:
+    """Click-free attack (raised cosine)."""
+    a = np.clip(t / attack, 0, 1)
+    return 0.5 - 0.5 * np.cos(np.pi * a)
+
+
+def _lowpass(sig: np.ndarray, cutoff: float) -> np.ndarray:
+    """One-pole low-pass, run twice for a gentle 12 dB/oct roll-off."""
+    k = math.exp(-2 * math.pi * cutoff / SR)
+    out = np.asarray(sig, dtype=np.float64)
+    for _ in range(2):
+        y = np.empty_like(out)
+        acc = 0.0
+        for i, v in enumerate(out):
+            acc = (1 - k) * v + k * acc
+            y[i] = acc
+        out = y
+    return out.astype(np.float32)
+
+
+def _mallet(freq: float, dur: float, decay: float, bright: float = 0.25) -> np.ndarray:
+    """Warm marimba/kalimba tone: fundamental + a quickly fading upper partial."""
     n = int(SR * dur)
     t = np.arange(n) / SR
-    f = 980 * np.exp(-t * 16) + 280
+    body = np.sin(2 * np.pi * freq * t) * np.exp(-t * decay)
+    oct_ = 0.18 * np.sin(2 * np.pi * freq * 2 * t) * np.exp(-t * decay * 2.2)
+    tine = bright * np.sin(2 * np.pi * freq * 3.98 * t) * np.exp(-t * decay * 6)
+    return ((body + oct_ + tine) * _soft(t, 0.003)).astype(np.float32)
+
+
+def _arp(notes, step: float, dur: float, decay: float, gain: float, bright: float = 0.2) -> np.ndarray:
+    n = int(SR * (dur + step * len(notes)))
+    out = np.zeros(n, dtype=np.float32)
+    for i, note in enumerate(notes):
+        tone = _mallet(_midi(note), dur, decay, bright) * gain * (0.85 ** i)
+        s0 = int(i * step * SR)
+        out[s0:s0 + len(tone)] += tone[: n - s0]
+    return out
+
+
+def _sfx_pop() -> np.ndarray:
+    """Soft bubble 'bloop' (was a bright 1 kHz chirp)."""
+    dur = 0.16
+    n = int(SR * dur)
+    t = np.arange(n) / SR
+    f = 330 + 260 * np.exp(-t * 28)
     phase = 2 * np.pi * np.cumsum(f) / SR
-    sig = np.sin(phase) * np.exp(-t * 24) + 0.35 * np.sin(2 * phase) * np.exp(-t * 40)
-    return sig.astype(np.float32)
+    sig = np.sin(phase) * np.exp(-t * 26) * _soft(t, 0.004)
+    return (sig * 0.9).astype(np.float32)
 
 
 def _sfx_ding() -> np.ndarray:
-    dur = 0.9
-    n = int(SR * dur)
-    t = np.arange(n) / SR
-    sig = (
-        np.sin(2 * np.pi * 880 * t) * np.exp(-t * 5.5)
-        + 0.55 * np.sin(2 * np.pi * 1320 * t) * np.exp(-t * 7)
-        + 0.22 * np.sin(2 * np.pi * 1760 * t) * np.exp(-t * 9)
-    )
-    return (sig * np.clip(t / 0.004, 0, 1)).astype(np.float32)
+    """Two-note kalimba 'plink-plonk' (G4 -> D5), warm and short."""
+    return _lowpass(_arp([67, 74], 0.085, 0.7, 7.5, 0.55, bright=0.12), 3200)
 
 
 def _sfx_chime() -> np.ndarray:
-    dur = 1.5
-    n = int(SR * dur)
-    out = np.zeros(n, dtype=np.float32)
-    for i, note in enumerate([72, 76, 79, 84]):
-        start = int(i * 0.1 * SR)
-        f = _midi(note)
-        ln = n - start
-        t = np.arange(ln) / SR
-        bell = (np.sin(2 * np.pi * f * t) + 0.3 * np.sin(4 * np.pi * f * t)) * np.exp(-t * 3.6)
-        out[start:] += (bell * 0.4).astype(np.float32)
-    return out
+    """Marimba arpeggio for chapter cards."""
+    return _lowpass(_arp([60, 64, 67, 72], 0.09, 0.9, 5.0, 0.5, bright=0.15), 3500)
 
 
 def _sfx_success() -> np.ndarray:
-    dur = 1.8
-    n = int(SR * dur)
-    out = np.zeros(n, dtype=np.float32)
-    for i, note in enumerate([72, 76, 79, 84, 88]):
-        start = int(i * 0.085 * SR)
-        f = _midi(note)
-        ln = n - start
-        t = np.arange(ln) / SR
-        env = np.exp(-t * 3.6) * np.clip(t / 0.003, 0, 1)
-        out[start:] += ((np.sin(2 * np.pi * f * t) + 0.25 * np.sin(4 * np.pi * f * t)) * env * 0.3).astype(np.float32)
-    return out
+    """Happy marimba run for the finish."""
+    return _lowpass(_arp([60, 64, 67, 72, 76, 79], 0.075, 1.1, 4.0, 0.42, bright=0.15), 3800)
 
 
 def _sfx_sparkle() -> np.ndarray:
-    dur = 1.2
-    n = int(SR * dur)
-    out = np.zeros(n, dtype=np.float32)
-    rng = np.random.default_rng(99)
-    for _ in range(8):
-        start = int(rng.uniform(0, 0.8) * SR)
-        f = rng.uniform(1700, 3300)
-        ln = min(n - start, int(0.25 * SR))
-        t = np.arange(ln) / SR
-        out[start:start + ln] += (np.sin(2 * np.pi * f * t) * np.exp(-t * 22) * 0.2).astype(np.float32)
-    return out
+    """Soft music-box twinkle (was random 1.7-3.3 kHz pings)."""
+    return _lowpass(_arp([84, 79, 88, 83, 91], 0.11, 0.5, 9.0, 0.16, bright=0.05), 4000)
 
 
 def _sfx_whoosh() -> np.ndarray:
-    dur = 0.5
+    """Airy swish: band-limited noise around 300-1500 Hz (was 8-12 kHz hiss)."""
+    dur = 0.42
     n = int(SR * dur)
     rng = np.random.default_rng(11)
-    noise = rng.standard_normal(n)
-    smooth = np.convolve(noise, np.ones(32) / 32, mode="same")
-    band = noise - smooth
+    spec = np.fft.rfft(rng.standard_normal(n))
+    f = np.fft.rfftfreq(n, 1 / SR)
+    band = np.exp(-0.5 * (np.log(np.maximum(f, 1) / 650) / 0.55) ** 2)
+    sig = np.fft.irfft(spec * band, n)
+    sig /= np.max(np.abs(sig)) + 1e-9
     t = np.arange(n) / SR
-    env = np.sin(np.pi * np.clip(t / dur, 0, 1)) ** 2
-    sig = (band * env * 1.2).astype(np.float32)
-    pan = np.linspace(-0.7, 0.7, n)
+    env = np.sin(np.pi * np.clip(t / dur, 0, 1)) ** 3
+    sig = (sig * env * 0.55).astype(np.float32)
+    pan = np.linspace(-0.5, 0.5, n)
     return np.stack([sig * (1 - 0.4 * np.maximum(pan, 0)), sig * (1 + 0.4 * np.minimum(pan, 0))], axis=1)
 
 
+_SFX_CACHE: dict = {}
+
+
 def make_sfx(kind: str) -> np.ndarray:
-    return {
+    if kind in _SFX_CACHE:
+        return _SFX_CACHE[kind]
+    sig = {
         "pop": _sfx_pop,
         "ding": _sfx_ding,
         "chime": _sfx_chime,
@@ -204,6 +228,8 @@ def make_sfx(kind: str) -> np.ndarray:
         "sparkle": _sfx_sparkle,
         "whoosh": _sfx_whoosh,
     }.get(kind, _sfx_pop)()
+    _SFX_CACHE[kind] = sig
+    return sig
 
 
 def _decode(path: Path) -> np.ndarray:
@@ -216,7 +242,13 @@ def _decode(path: Path) -> np.ndarray:
     data = np.frombuffer(result.stdout, dtype="<f4")
     if data.size % 2:
         data = data[:-1]
-    return data.reshape(-1, 2).astype(np.float32)
+    data = data.reshape(-1, 2).astype(np.float32)
+    fade = min(len(data) // 4, int(0.008 * SR))
+    if fade > 1:
+        ramp = np.linspace(0.0, 1.0, fade, dtype=np.float32)[:, None]
+        data[:fade] *= ramp
+        data[-fade:] *= ramp[::-1]
+    return data
 
 
 def _place(out: np.ndarray, sig: np.ndarray, t0: float, gain: float = 1.0) -> None:
@@ -274,7 +306,7 @@ def build_mix(clips: list, timeline: dict, out_path: Path) -> dict:
         duck,
     ).astype(np.float32)
 
-    music = _music_loop()
+    music = _music_loop(int(timeline.get("theme_index", 0)))
     loop_n = len(music)
     for start in range(0, n, loop_n):
         stop = min(n, start + loop_n)

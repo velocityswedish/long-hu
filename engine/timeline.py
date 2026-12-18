@@ -137,6 +137,7 @@ def build_timeline(chapters: list) -> dict:
         thumb_t = 0.0
 
     lang = config.LANGUAGE
+    theme_index, theme = config.theme_for()
     copy = {
         "intro_tag": f"Learn {lang['name']} <b>one chapter at a time</b>",
         "intro_cta": f"Let's begin · {lang.get('greeting', '')}".strip(),
@@ -150,6 +151,8 @@ def build_timeline(chapters: list) -> dict:
         "brand_bottom": config.BRAND_LOCKUP_BOTTOM,
         "handle": config.HANDLE,
         "mascot": config.MASCOT_NAME,
+        "theme": theme,
+        "theme_index": theme_index,
         "copy": copy,
         "language": {
             "code": lang["code"],
@@ -160,6 +163,10 @@ def build_timeline(chapters: list) -> dict:
             "rtl": lang.get("rtl", False),
             "char_tiles": lang.get("char_tiles", False),
             "glyphs": lang.get("glyphs", ""),
+            "flag": lang.get("flag", ""),
+            "greeting": lang.get("greeting", ""),
+            "encouragement": lang.get("encouragement", ""),
+            "praise": lang.get("praise") or [lang.get("encouragement", "")],
         },
         "intro": {"start": 0.0, "end": config.INTRO_DURATION},
         "chapters": chapter_items,

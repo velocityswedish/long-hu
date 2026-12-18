@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import os
 import subprocess
+import sys
 import time
 from pathlib import Path
 
@@ -32,6 +33,14 @@ def _launch(pw):
     return pw.chromium.launch(args=["--force-color-profile=srgb", "--font-render-hinting=none", "--disable-lcd-text"])
 
 
+def render_workers() -> int:
+    """Parallel browser workers: VELO_WORKERS, else one per CPU core (max 6)."""
+    env = os.getenv("VELO_WORKERS", "").strip()
+    if env.isdigit() and int(env) > 0:
+        return int(env)
+    return max(1, min(6, os.cpu_count() or 2))
+
+
 def render_video(timeline: dict, mix_path: Path, out_mp4: Path, work_dir: Path, fps: int = None) -> dict:
     fps = fps or config.FPS
     duration = float(timeline["duration"])
@@ -40,49 +49,42 @@ def render_video(timeline: dict, mix_path: Path, out_mp4: Path, work_dir: Path, 
     silent = work_dir / "silent.mp4"
     thumb_png = work_dir / "thumb.png"
     thumb_jpg = out_mp4.parent / "cover.jpg"
-    encode_log = work_dir / "ffmpeg_encode.log"
+    tl_path = work_dir / "timeline.json"
+    tl_path.write_text(json.dumps(timeline, ensure_ascii=False), encoding="utf-8")
 
-    print(f"[video] Rendering {total} frames at {fps}fps ({duration:.1f}s, 1920x1080)")
+    workers = min(render_workers(), max(1, total // 60))
+    print(f"[video] Rendering {total} frames at {fps}fps ({duration:.1f}s, 1920x1080) with {workers} parallel workers")
 
-    proc = None
-    log_handle = None
+    with sync_playwright() as pw:
+        browser = _launch(pw)
+        page = _open_page(browser, timeline)
+        page.evaluate("t => window.seek(t)", timeline.get("thumb_t", 0))
+        page.screenshot(path=str(thumb_png), type="png")
+        browser.close()
+
+    bounds = [round(total * k / workers) for k in range(workers + 1)]
+    segments = [work_dir / f"part{k:02d}.mp4" for k in range(workers)]
+    t_start = time.time()
+    procs = [
+        subprocess.Popen([sys.executable, "-m", "engine.render_chunk", str(tl_path), str(bounds[k]), str(bounds[k + 1]), str(fps), str(segments[k])],
+                         cwd=str(config.BASE_DIR))
+        for k in range(workers)
+    ]
     try:
-        with sync_playwright() as pw:
-            browser = _launch(pw)
-            page = _open_page(browser, timeline)
+        codes = [pr.wait() for pr in procs]
+    finally:
+        for pr in procs:
+            if pr.poll() is None:
+                pr.kill()
+    if any(codes):
+        raise RuntimeError(f"frame rendering failed (worker exit codes {codes})")
+    elapsed = time.time() - t_start
+    print(f"[video] Frames done in {elapsed / 60:.1f} min ({total / max(elapsed, 0.01):.1f} fps overall)")
 
-            page.evaluate("t => window.seek(t)", timeline.get("thumb_t", 0))
-            page.screenshot(path=str(thumb_png), type="png")
-
-            cmd = [
-                "ffmpeg", "-y", "-loglevel", "error",
-                "-f", "image2pipe", "-vcodec", "mjpeg", "-framerate", str(fps), "-i", "-",
-                "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
-                "-pix_fmt", "yuv420p", str(silent),
-            ]
-            log_handle = open(encode_log, "wb")
-            proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=log_handle)
-
-            t_start = time.time()
-            for i in range(total):
-                page.evaluate("t => window.seek(t)", i / fps)
-                jpg = page.screenshot(type="jpeg", quality=90)
-                proc.stdin.write(jpg)
-                if i % 180 == 0 or i == total - 1:
-                    elapsed = time.time() - t_start
-                    rate = (i + 1) / elapsed if elapsed else 0
-                    eta = (total - i - 1) / rate if rate else 0
-                    print(f"  frame {i + 1}/{total}  {rate:4.1f} fps  eta {eta:4.0f}s")
-
-            proc.stdin.close()
-            code = proc.wait()
-            log_handle.close()
-            log_handle = None
-            if code != 0:
-                print(encode_log.read_text(errors="ignore")[-2000:])
-                raise RuntimeError("ffmpeg frame encoding failed")
-
-            browser.close()
+    try:
+        listing = work_dir / "parts.txt"
+        listing.write_text("".join(f"file '{seg.resolve().as_posix()}'\n" for seg in segments), encoding="utf-8")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(listing), "-c", "copy", str(silent)], check=True)
 
         print("[video] Muxing audio...")
         subprocess.run(
@@ -101,14 +103,9 @@ def render_video(timeline: dict, mix_path: Path, out_mp4: Path, work_dir: Path, 
         print(f"[video] Done: {out_mp4.name} ({size_mb:.1f} MB)")
         return {"video": str(out_mp4), "cover": str(thumb_jpg), "frames": total}
     finally:
-        if proc and proc.poll() is None:
-            proc.kill()
-        if log_handle:
-            log_handle.close()
-        if silent.exists():
-            silent.unlink()
-        if thumb_png.exists():
-            thumb_png.unlink()
+        for f in [silent, thumb_png, *segments, *[seg.with_suffix(".log") for seg in segments]]:
+            if f.exists():
+                f.unlink()
 
 
 def capture_stills(timeline: dict, times: list, out_dir: Path, prefix: str = "still") -> list:

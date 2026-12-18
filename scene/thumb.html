@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Velocity thumbnail</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+@font-face { font-family: 'Nunito'; src: url('fonts/Nunito-Variable.ttf') format('truetype'); font-weight: 200 1000; font-display: block; }
+@font-face { font-family: 'Noto'; src: url('fonts/NotoSans-Variable.ttf') format('truetype'); font-weight: 100 900; font-display: block; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1280px; height: 720px; overflow: hidden; background: #000; font-family: 'Nunito', 'Script', 'Noto', sans-serif; }
+#t { position: relative; width: 1280px; height: 720px; overflow: hidden; --accent: #FF5864; }
+#world { position: absolute; inset: 0; }
+#world svg { width: 1280px; height: 720px; }
+#shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(18, 8, 46, .72) 0%, rgba(18, 8, 46, .48) 44%, rgba(18, 8, 46, 0) 66%); }
+#burst { position: absolute; right: -160px; top: -10px; width: 900px; height: 900px; border-radius: 50%;
+  background: repeating-conic-gradient(from 0deg, rgba(255, 255, 255, .24) 0deg 9deg, rgba(255, 255, 255, 0) 9deg 18deg);
+  -webkit-mask: radial-gradient(circle, #000 28%, transparent 68%); mask: radial-gradient(circle, #000 28%, transparent 68%); }
+.actor { position: absolute; left: 0; top: 0; width: 400px; height: 460px; transform-origin: 200px 438px; }
+.actor svg { width: 400px; height: 460px; overflow: visible; }
+#layer { position: absolute; inset: 0; }
+.copy { position: absolute; left: 44px; top: 34px; width: 700px; }
+.stroke { -webkit-text-stroke: 15px #170B33; paint-order: stroke fill; }
+.flagpill { display: inline-flex; align-items: center; gap: 14px; background: #fff; color: #170B33; font-weight: 1000; font-size: 30px; letter-spacing: .07em;
+  padding: 9px 26px 9px 10px; border-radius: 999px; box-shadow: 0 8px 0 rgba(0, 0, 0, .28); transform: rotate(-3deg); white-space: nowrap; }
+.flag { width: 58px; height: 40px; border-radius: 9px; object-fit: cover; box-shadow: 0 2px 6px rgba(0, 0, 0, .3); }
+.big { font-weight: 1000; line-height: .9; color: #FFD23F; letter-spacing: -.02em; }
+.mid { font-weight: 1000; line-height: .98; color: #FFFFFF; letter-spacing: -.01em; }
+.pill { display: inline-block; font-weight: 1000; color: #fff; background: var(--accent); border-radius: 22px; padding: 6px 26px 10px;
+  box-shadow: 0 8px 0 rgba(0, 0, 0, .3); transform: rotate(-2deg); white-space: nowrap; }
+.bubble { position: absolute; background: #fff; color: #170B33; border-radius: 32px; padding: 16px 28px 18px; box-shadow: 0 10px 0 rgba(0, 0, 0, .22), 0 20px 40px rgba(0, 0, 0, .3);
+  font-weight: 1000; line-height: 1.08; overflow-wrap: anywhere; }
+.bubble small { display: block; font-weight: 800; color: #6B6890; font-size: 24px; margin-top: 6px; }
+.bubble::after { content: ''; position: absolute; left: var(--tail, 70%); bottom: -28px; border-left: 16px solid transparent; border-right: 26px solid transparent; border-top: 34px solid #fff; transform: skewX(14deg); }
+.bubble.navy { background: #2B2E4A; color: #fff; }
+.bubble.navy::after { border-top-color: #2B2E4A; }
+.sticker { position: absolute; width: 168px; height: 168px; display: grid; place-items: center; text-align: center; color: #170B33; font-weight: 1000; font-size: 25px; line-height: 1;
+  background: #FFD23F; clip-path: polygon(50% 0, 61% 12%, 77% 6%, 80% 22%, 96% 25%, 90% 40%, 100% 52%, 88% 62%, 93% 78%, 77% 80%, 72% 96%, 58% 88%, 45% 100%, 36% 87%, 20% 93%, 18% 77%, 3% 72%, 10% 57%, 0 44%, 12% 35%, 8% 19%, 24% 18%, 30% 3%, 43% 11%); }
+.sticker b { display: block; font-size: 46px; }
+.arrow { position: absolute; width: 150px; height: 110px; }
+.handle { position: absolute; left: 46px; bottom: 22px; color: #fff; font-weight: 1000; font-size: 22px; opacity: .92; letter-spacing: .04em; text-shadow: 0 2px 6px rgba(0, 0, 0, .6); }
+.chips { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 20px; max-width: 700px; }
+.chip { display: flex; align-items: center; gap: 10px; background: rgba(255, 255, 255, .96); color: #170B33; font-weight: 1000; font-size: 25px; padding: 7px 20px 7px 7px; border-radius: 999px; box-shadow: 0 6px 0 rgba(0, 0, 0, .25); }
+.chip i { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; color: #fff; padding: 9px; }
+.svg-ico { width: 100%; height: 100%; }
+.banner { display: inline-block; background: #E8303F; color: #fff; font-weight: 1000; font-size: 52px; padding: 8px 30px 12px; border-radius: 18px; transform: rotate(-2deg);
+  box-shadow: 0 10px 0 #9A1824; white-space: nowrap; letter-spacing: .01em; }
+.say-card { position: absolute; left: 44px; top: 170px; width: 760px; background: #fff; border-radius: 40px; padding: 26px 34px 30px; box-shadow: 0 14px 0 var(--accent), 0 30px 60px rgba(0, 0, 0, .35); }
+.say-card .nat { font-weight: 1000; color: #170B33; line-height: 1.12; overflow-wrap: anywhere; }
+.say-card .nat .hl { background: #FFD23F; border-radius: 14px; padding: 0 10px; }
+.say-card .en { margin-top: 12px; font-weight: 900; color: #6B6890; font-size: 30px; }
+.mic { position: absolute; right: -36px; top: -36px; width: 96px; height: 96px; border-radius: 50%; background: #FFD23F; color: #3A2600; padding: 22px; box-shadow: 0 8px 0 #D9A21C; }
+.fan { position: absolute; left: 50px; top: 268px; width: 700px; }
+.fcard { position: absolute; left: 0; width: 640px; background: #fff; border-radius: 28px; padding: 14px 24px 16px 70px; box-shadow: 0 10px 0 rgba(0, 0, 0, .2), 0 20px 30px rgba(0, 0, 0, .25); }
+.fcard .n { position: absolute; left: 16px; top: 50%; margin-top: -22px; width: 44px; height: 44px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 1000; font-size: 24px; display: grid; place-items: center; }
+.fcard .nat { font-weight: 1000; color: #170B33; font-size: 36px; line-height: 1.1; overflow-wrap: anywhere; }
+.fcard .en { font-weight: 800; color: #6B6890; font-size: 21px; margin-top: 2px; }
+</style>
+</head>
+<body>
+<div id="t"><div id="world"></div><div id="shade"></div><div id="burst"></div><div id="buddy" class="actor"></div><div id="hero" class="actor"></div><div id="layer"></div></div>
+<script src="icons.js"></script>
+<script src="mascots.js"></script>
+<script src="mascots2.js"></script>
+<script src="worlds.js"></script>
+<script src="worlds2.js"></script>
+<script src="worlds3.js"></script>
+<script>
+(() => {
+  const D = window.__THUMB__;
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const $ = (id) => document.getElementById(id);
+  const DIR = D.rtl ? 'rtl' : 'auto';
+  /* shrink font until the element fits its width and (optional) height */
+  const fit = (el, max, min, maxH) => {
+    if (!el) return;
+    let s = max; el.style.fontSize = s + 'px';
+    while (s > min && (el.scrollWidth > el.clientWidth + 1 || (maxH && el.offsetHeight > maxH))) { s -= 2; el.style.fontSize = s + 'px'; }
+  };
+  const arrow = (c) => `<svg class="arrow" viewBox="0 0 150 110"><path d="M10 20 C 60 0 110 20 120 80" stroke="${c}" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M92 70 L122 96 L138 58" stroke="${c}" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+  const flag = `<img class="flag" src="flags/${esc(D.flag)}.png" onerror="this.style.display='none'">`;
+
+  function place(el, cx, by, s) { el.style.transform = `translate(${cx - 200}px, ${by - 438}px) scale(${s})`; }
+  function bubbleAt(el, cx, headY) {
+    const w = el.offsetWidth; const x = Math.max(16, Math.min(1264 - w, cx - w * 0.7));
+    el.style.left = x + 'px'; el.style.top = (headY - el.offsetHeight - 30) + 'px';
+    el.style.setProperty('--tail', Math.max(30, Math.min(w - 50, cx - x - 20)) + 'px');
+  }
+
+  const LABELS = ['Big number hook', 'How do you say...?', 'Speak + topic', 'Can you say this?', 'Most useful phrases'];
+
+  window.renderThumb = (variant, theme) => {
+    window.thumbReady = false;
+    const W = WORLDS[theme] || WORLDS.meadow;
+    const h = D.heroes[variant % D.heroes.length];
+    $('t').style.setProperty('--accent', h.accent);
+    $('world').innerHTML = W.build();
+    W.animate($('world'), 3.0);
+    const mk = W.mascot; let bk = W.buddy || 'bunny'; if (bk === mk) bk = mk === 'bunny' ? 'cat' : 'bunny';
+    const hero = $('hero'); const buddy = $('buddy');
+    mountMascot(hero, mk); mountMascot(buddy, bk);
+    const lang = D.language.toUpperCase();
+    const layout = variant % LABELS.length;
+    const L = $('layer');
+    let html = '';
+    // character placement: mascot (native speaker) big on the right, buddy (English) beside it
+    let M = { cx: 1080, by: 770, s: 1.34 }; let B = { cx: 820, by: 760, s: 0.98 };
+    let mPose = { talk: 0.9, look: -1, tilt: 5 }; let bPose = { look: 1, perk: 1, tilt: 6 };
+
+    if (layout === 0) {
+      html = `<div class="copy">
+          <div class="flagpill">${flag}LEARN ${esc(lang)}</div>
+          <div class="big stroke" style="font-size:240px;margin-top:6px">${D.lesson.phrases}</div>
+          <div class="mid stroke" id="fitA" style="font-size:92px;white-space:nowrap;width:700px">${esc(lang)} PHRASES</div>
+          <div class="pill" style="font-size:52px;margin-top:22px">in ${esc(D.lesson.minutes)} minutes</div>
+        </div>
+        <div class="sticker" style="right:22px;bottom:22px;transform:rotate(-8deg)"><span><b>A1</b>BEGINNER</span></div>
+        <div class="bubble" id="bubM" dir="${DIR}" style="max-width:440px;font-size:46px">${esc(h.native)}</div>`;
+      B = { cx: 640, by: 790, s: 0.82 };
+    } else if (layout === 1) {
+      html = `<div class="copy">
+          <div class="flagpill">${flag}${esc(lang)} FOR BEGINNERS</div>
+          <div class="mid stroke" style="font-size:104px;margin-top:24px">HOW DO<br>YOU SAY…</div>
+          <div class="big stroke" id="enq" style="font-size:76px;margin-top:14px;line-height:1.04;width:640px">“${esc(h.english)}”</div>
+        </div>
+        <div class="bubble" id="bubM" dir="${DIR}" style="max-width:460px;font-size:54px">${esc(h.native)}</div>
+        <div style="position:absolute;left:600px;top:150px;transform:rotate(18deg)">${arrow('#FFD23F')}</div>`;
+      M = { cx: 1090, by: 790, s: 1.3 }; B = { cx: 1240, by: 800, s: 0.7 };
+      mPose = { talk: 1, look: -1, point: 1, tilt: -4 };
+    } else if (layout === 2) {
+      html = `<div class="copy">
+          <div class="flagpill">${flag}<span dir="auto">${esc(D.nativeName)}</span></div>
+          <div class="mid stroke" style="font-size:116px;margin-top:20px">SPEAK</div>
+          <div class="big stroke" id="langBig" style="font-size:150px;white-space:nowrap;width:700px">${esc(lang)}</div>
+          <div class="pill" id="topic" style="font-size:50px;margin-top:18px;max-width:680px">${esc(h.chapter)}</div>
+          <div class="chips">${D.chapters.slice(0, 3).map((c) => `<div class="chip"><i style="background:${c.accent}">${makeIcon(c.icon)}</i>${esc(c.english)}</div>`).join('')}</div>
+        </div>
+        <div class="sticker" style="right:24px;top:20px;transform:rotate(12deg)"><span><b>${D.lesson.phrases}</b>PHRASES</span></div>
+        <div class="bubble navy" id="bubB" style="font-size:40px;white-space:nowrap">Let's go!</div>`;
+      mPose = { happy: 1, wave: 1, jump: 14 }; bPose = { happy: 1, look: 1, jump: 6 };
+    } else if (layout === 3) {
+      html = `<div style="position:absolute;left:44px;top:40px"><div class="banner">CAN YOU SAY THIS?</div></div>
+        <div class="say-card"><div class="mic">${makeIcon('mic')}</div>
+          <div class="nat" id="sayNat" dir="${DIR}" style="font-size:76px">${(() => { const w = String(h.native).split(/\s+/); return w.length > 1 ? `<span class="hl">${esc(w[0])}</span> ${esc(w.slice(1).join(' '))}` : `<span class="hl">${esc(h.native)}</span>`; })()}</div>
+          <div class="en">${esc(h.english)}</div>
+        </div>
+        <div class="bubble navy" id="bubB" style="font-size:64px;padding:8px 34px 12px">?</div>
+        <div class="flagpill" style="position:absolute;left:44px;bottom:70px">${flag}${esc(lang)} · ${D.lesson.phrases} PHRASES</div>`;
+      M = { cx: 1100, by: 790, s: 1.22 }; B = { cx: 905, by: 780, s: 0.92 };
+      mPose = { happy: 0.4, look: -1, point: 1 }; bPose = { look: -1, tilt: 10, perk: 1 };
+    } else {
+      const picks = [0, 1, 2].map((k) => D.heroes[(variant + k) % D.heroes.length]);
+      html = `<div class="copy">
+          <div class="mid stroke" style="font-size:84px">MOST USEFUL</div>
+          <div class="big stroke" id="mostLang" style="font-size:84px;white-space:nowrap;width:720px">${esc(lang)} PHRASES</div>
+        </div>
+        <div class="fan">${picks.map((p, k) => `<div class="fcard" style="top:${k * 118}px;transform:rotate(${[-2, 1.5, -1][k]}deg) translateX(${k * 14}px)"><span class="n">${k + 1}</span><div class="nat" dir="${DIR}">${esc(p.native)}</div><div class="en">${esc(p.english)}</div></div>`).join('')}</div>
+        <div class="pill" style="position:absolute;right:40px;top:40px;font-size:40px;transform:rotate(4deg)">FOR BEGINNERS</div>`;
+      M = { cx: 1090, by: 800, s: 1.24 }; B = { cx: 1250, by: 800, s: 0.76 };
+      mPose = { happy: 1, wave: 1 }; bPose = { happy: 1, look: -1 };
+    }
+
+    place(hero, M.cx, M.by, M.s); place(buddy, B.cx, B.by, B.s);
+    poseMascot(hero, 1.2, mPose); poseMascot(buddy, 2.1, bPose);
+    L.innerHTML = html + `<div class="handle">${esc(D.handle)}</div>`;
+
+    fit($('fitA'), 92, 44); fit($('langBig'), 150, 60); fit($('mostLang'), 84, 40);
+    const tp = $('topic'); if (tp) { tp.style.whiteSpace = 'nowrap'; fit(tp, 50, 26); }
+    const enq = $('enq'); if (enq) { let s = 76; enq.style.fontSize = s + 'px'; while (s > 40 && enq.offsetHeight > 250) { s -= 4; enq.style.fontSize = s + 'px'; } }
+    const sn = $('sayNat'); if (sn) { let s = 76; sn.style.fontSize = s + 'px'; while (s > 34 && sn.offsetHeight > 270) { s -= 4; sn.style.fontSize = s + 'px'; } }
+    document.querySelectorAll('.fcard .nat').forEach((n) => { let s = 36; n.style.fontSize = s + 'px'; while (s > 20 && n.offsetHeight > 88) { s -= 2; n.style.fontSize = s + 'px'; } });
+    const headY = (P) => P.by - (438 - 60) * P.s;
+    const bm = $('bubM');
+    if (bm) { let s = parseInt(bm.style.fontSize, 10); while (s > 26 && bm.offsetHeight > 200) { s -= 2; bm.style.fontSize = s + 'px'; } bubbleAt(bm, M.cx - 20, headY(M) + 30); }
+    const bb = $('bubB'); if (bb) { if (layout === 2) bubbleAt(bb, M.cx + 150, headY(M) + 40); else bubbleAt(bb, B.cx + 10, headY(B) + 20); }
+    document.fonts.ready.then(() => requestAnimationFrame(() => { window.thumbReady = true; window.thumbLabel = LABELS[layout]; }));
+  };
+  window.THUMB_LABELS = ['Big number hook', 'How do you say...?', 'Speak + topic', 'Can you say this?', 'Most useful phrases'];
+  const ALL = [D.nativeName, ...D.heroes.map((x) => x.native + ' ' + x.english)].join(' ') + ' ABCabc123';
+  const loads = []; ['1000', '900', '800'].forEach((w) => ['Nunito', 'Script', 'Noto'].forEach((f) => loads.push(document.fonts.load(`${w} 60px ${f}`, ALL).catch(() => null))));
+  Promise.all(loads).then(() => document.fonts.ready).then(() => { window.thumbBoot = true; });
+})();
+</script>
+</body>
+</html>
