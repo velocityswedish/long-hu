@@ -213,6 +213,57 @@ async def _synth_phrase(index: int, phrase: dict, audio_dir: Path, semaphore):
     }
 
 
+def brand_name() -> str:
+    """'VELOCITY SPANISH' -> 'Velocity Spanish' (how the channel name is spoken and shown)."""
+    return " ".join(w.capitalize() for w in config.BRAND.split())
+
+
+def voiceover_lines() -> dict:
+    """The branded lines the two characters say at the start and the end of every lesson."""
+    lang = config.LANGUAGE
+    brand = brand_name()
+    return {
+        "intro_native": lang.get("greeting", ""),
+        "intro_en": [f"Welcome to {brand}!", f"Let's learn {lang['name']} together!"],
+        "outro_native": lang.get("encouragement", ""),
+        "outro_en": [f"Thanks for learning with {brand}.", "See you tomorrow!"],
+    }
+
+
+def synthesize_voiceover(audio_dir: Path) -> dict:
+    """Speak the intro/outro lines. Returns {key: {path, duration, words, text, parts}}; a line that fails is left out."""
+    audio_dir.mkdir(parents=True, exist_ok=True)
+    lang = config.LANGUAGE
+    lines = voiceover_lines()
+
+    async def one(key, text):
+        parts = text if isinstance(text, list) else [text]
+        spoken = _for_speech(" ".join(parts))
+        if not spoken:
+            return key, None
+        path = audio_dir / f"vo_{key}.mp3"
+        try:
+            if key.endswith("_native"):
+                bounds, dur = await _synth_native(spoken, path, None)
+            else:
+                bounds, dur = await _synth_with_retry(
+                    spoken, [lang["english_voice"], lang.get("english_fallback_voice", "en-US-GuyNeural")],
+                    path, lang["english_rate"], lang["english_pitch"])
+        except Exception as exc:  # noqa: BLE001 - the lesson still works without the voice-over
+            print(f"  [tts] voice-over {key} skipped: {exc}")
+            return key, None
+        return key, {"path": path, "duration": dur, "text": spoken, "parts": parts,
+                     "words": map_word_timings(spoken, bounds, dur)}
+
+    async def run():
+        return await asyncio.gather(*[one(k, v) for k, v in lines.items()])
+
+    out = {k: v for k, v in asyncio.run(run()) if v}
+    for k, v in out.items():
+        print(f"  voice-over {k}: {v['duration']:.2f}s | {v['text']}")
+    return out
+
+
 def synthesize_all(phrases: list, audio_dir: Path) -> list:
     audio_dir.mkdir(parents=True, exist_ok=True)
     lang = config.LANGUAGE

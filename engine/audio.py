@@ -284,6 +284,8 @@ def build_mix(clips: list, timeline: dict, out_path: Path) -> dict:
         _place(master, en, item["en_start"], 1.0)
         _place(master, native, item["vi_start"], 1.0)
         _place(master, native, item["vi_repeat_start"], 0.92)
+    for vo in (timeline.get("voice") or {}).values():
+        _place(master, _decode(vo["path"]), vo["start"], 1.0)
 
     peak = float(np.max(np.abs(master))) or 1.0
     master *= 0.9 / peak

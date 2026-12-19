@@ -156,7 +156,8 @@ def main():
         clips = tts.synthesize_all(flat, OUT / "audio")
         for p, c in zip(flat, clips):
             p["clip"] = c
-    tl = timeline.build_timeline(chapters)
+    voiceover = None if args.stills else tts.synthesize_voiceover(OUT / "audio")
+    tl = timeline.build_timeline(chapters, voiceover)
     (OUT / "timeline.json").write_text(json.dumps(tl, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"timeline {tl['duration']:.1f}s, {len(tl['phrases'])} phrases")
     if not args.stills:

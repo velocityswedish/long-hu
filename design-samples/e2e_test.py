@@ -13,10 +13,11 @@ flat = [p for ch in chapters for p in ch["phrases"]]
 clips = tts.synthesize_all(flat, HERE / "out" / "audio")
 for p, c in zip(flat, clips):
     p["clip"] = c
+voiceover = tts.synthesize_voiceover(HERE / "out" / "audio")
 for theme in sys.argv[1:]:
     os.environ["VELO_THEME"] = theme
     d = HERE / "out" / f"e2e_{theme}"; d.mkdir(parents=True, exist_ok=True)
-    tl = timeline.build_timeline(chapters)
+    tl = timeline.build_timeline(chapters, voiceover)
     assert tl["theme"] == theme, tl["theme"]
     mix = d / "mix.wav"
     audio.build_mix(clips, tl, mix)

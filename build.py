@@ -38,7 +38,7 @@ def _phrase_seconds(clip):
 
 
 def _lesson_seconds(chapters):
-    total = config.INTRO_DURATION + len(chapters) * config.CHAPTER_INTRO_DURATION + config.OUTRO_DURATION
+    total = config.INTRO_DURATION + 3.0 + len(chapters) * config.CHAPTER_INTRO_DURATION + config.OUTRO_DURATION + 1.5  # + spoken welcome and sign-off
     return total + sum(_phrase_seconds(p["clip"]) for ch in chapters for p in ch["phrases"])
 
 
@@ -109,8 +109,10 @@ def main() -> int:
     flat = kept
     clips = [p["clip"] for p in flat]
 
+    voiceover = tts.synthesize_voiceover(audio_dir)
+
     print("\n[3/7] Timeline")
-    tl = timeline.build_timeline(chapters)
+    tl = timeline.build_timeline(chapters, voiceover)
     timeline_path = lesson_dir / "timeline.json"
     timeline_path.write_text(json.dumps(tl, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"      {tl['duration']:.1f}s · {len(tl['phrases'])} phrases · {len(tl['chapters'])} chapters · {len(tl['sfx'])} sfx")

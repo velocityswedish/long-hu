@@ -211,7 +211,8 @@ body { font-family: 'Nunito', 'Script', 'Noto', sans-serif; -webkit-font-smoothi
 .cta { position: absolute; left: 70px; right: 70px; bottom: 56px; display: flex; align-items: center; gap: 18px; padding: 22px 34px; border-radius: 999px;
   background: linear-gradient(180deg, #FF5864, #E0303F); color: #fff; font-size: 32px; font-weight: 800; box-shadow: 0 10px 0 -2px #A8202D, 0 26px 40px -16px rgba(200, 30, 40, .6); }
 .cta b { font-weight: 1000; }
-.cta-bell { width: 40px; height: 40px; color: #FFD34E; }
+.cta-bell { width: 40px; height: 40px; flex: none; color: #FFD34E; }
+.cta-handle { flex: none; }
 .cta-handle { margin-left: auto; font-weight: 1000; background: rgba(255, 255, 255, .2); padding: 8px 20px; border-radius: 999px; font-size: 26px; }
 
 /* preview controls */

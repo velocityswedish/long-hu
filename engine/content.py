@@ -81,6 +81,13 @@ def _native_of(entry: dict) -> str:
     return ""
 
 
+def _latin_only(text: str) -> str:
+    """Pronunciation guides are read by English speakers: drop stray characters from other scripts
+    (the model sometimes leaks e.g. a Hebrew vowel point into a romanization)."""
+    keep = (lambda o: o < 0x0370 or 0x1E00 <= o <= 0x1EFF or 0x2000 <= o <= 0x206F)
+    return re.sub(r"\s+", " ", "".join(c for c in text if keep(ord(c)))).strip()
+
+
 def _load_history():
     history = _load_json(PHRASE_HISTORY_FILE, {"phrases": []})
     used_en, used_nat = set(), set()
@@ -137,7 +144,7 @@ def _normalize(item):
         return None
     english = str(item.get("english", "")).strip()
     native = _native_of(item)
-    translit = str(item.get("transliteration") or item.get("romanization") or "").strip()
+    translit = _latin_only(str(item.get("transliteration") or item.get("romanization") or ""))
     if not english or not native:
         return None
 

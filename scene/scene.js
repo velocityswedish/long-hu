@@ -459,6 +459,7 @@
     }
     return -1;
   }
+  const VOICE = T.voice || {};
   function talkAmount(t, lists) {
     for (const words of lists) {
       if (!words) continue;
@@ -679,14 +680,24 @@
     const b = { phase: 1.7 };
     let bm = null; let bb = null;
     if (sg.type === 'intro') {
-      m.wave = seg(t, 1.9, 2.3) * (1 - seg(t, 4.2, 4.6));
-      m.look = -0.6; m.happy = seg(t, 1.9, 2.1) * 0.3;
-      if (LANG.greeting) bm = { text: LANG.greeting, start: 2.0, end: 4.4 };
-      b.look = 1; b.perk = seg(t, 2.0, 2.4);
-      b.wave = seg(t, 4.5, 4.9) * (1 - seg(t, T.intro.end - 0.8, T.intro.end - 0.4));
-      bb = { text: `Let's learn ${LANG.name}!`, start: 4.5, end: T.intro.end - 0.3 };
-      const hop = t - 1.2; if (hop > 0 && hop < 0.5) m.jump += Math.sin((hop / 0.5) * Math.PI) * 60;
-      const hop2 = t - 4.4; if (hop2 > 0 && hop2 < 0.45) b.jumpExtra = Math.sin((hop2 / 0.45) * Math.PI) * 50;
+      const gn = VOICE.intro_native; const we = VOICE.intro_en;
+      const g0 = gn ? gn.start : 2.0; const g1 = gn ? gn.end + 0.35 : 4.4;
+      const w0 = we ? we.start : 4.5;
+      m.wave = seg(t, g0 - 0.1, g0 + 0.3) * (1 - seg(t, g1, g1 + 0.4));
+      m.look = -0.6; m.happy = seg(t, g0 - 0.1, g0 + 0.1) * 0.3;
+      if (gn) m.talk = talkAmount(t, [gn.words]);
+      if (LANG.greeting) bm = { text: LANG.greeting, start: g0 - 0.1, end: Math.min(g1 + 0.6, w0 + 0.4) };
+      b.look = 1; b.perk = seg(t, g0, g0 + 0.4);
+      b.wave = seg(t, w0, w0 + 0.4) * (1 - seg(t, T.intro.end - 0.8, T.intro.end - 0.4));
+      if (we) {
+        b.talk = talkAmount(t, [we.words]);
+        const k = we.marks.length > 1 && t >= we.marks[1].t0 - 0.05 ? 1 : 0;
+        bb = { text: we.parts[k], start: k ? we.marks[1].t0 - 0.05 : w0 - 0.1, end: k ? T.intro.end - 0.3 : we.marks[1] ? we.marks[1].t0 - 0.05 : T.intro.end - 0.3 };
+      } else {
+        bb = { text: `Let's learn ${LANG.name}!`, start: 4.5, end: T.intro.end - 0.3 };
+      }
+      const hop = t - (g0 - 1.0); if (hop > 0 && hop < 0.5) m.jump += Math.sin((hop / 0.5) * Math.PI) * 60;
+      const hop2 = t - (w0 - 0.1); if (hop2 > 0 && hop2 < 0.45) b.jumpExtra = Math.sin((hop2 / 0.45) * Math.PI) * 50;
     } else if (sg.type === 'chapter') {
       const u = t - sg.start;
       m.look = 1; m.perk = 1; b.look = 1; b.perk = 1;
@@ -724,11 +735,22 @@
       if (o > 0.8) m.jump += Math.max(0, Math.sin(k * Math.PI)) * 80;
       const k2 = ((o + 0.45) % 0.9) / 0.9;
       if (o > 1.2) b.jumpExtra = Math.max(0, Math.sin(k2 * Math.PI)) * 60;
+      const on = VOICE.outro_native; const oe = VOICE.outro_en;
+      const e0 = oe ? oe.start : T.outro.start + 6.6;
       m.wave = seg(o, 1.0, 1.3);
-      b.wave = seg(o, 6.6, 6.9);
-      bm = { text: LANG.encouragement || 'Great job!', start: T.outro.start + 0.9, end: T.outro.start + 6.4 };
-      bb = { text: 'See you tomorrow!', start: T.outro.start + 6.6, end: T.outro.end - 0.8 };
+      b.wave = seg(t, e0, e0 + 0.3);
+      if (on) m.talk = talkAmount(t, [on.words]);
+      bm = { text: LANG.encouragement || 'Great job!', start: T.outro.start + 0.9, end: e0 - 0.2 };
+      if (oe) {
+        b.talk = talkAmount(t, [oe.words]);
+        const k = oe.marks.length > 1 && t >= oe.marks[1].t0 - 0.05 ? 1 : 0;
+        bb = { text: oe.parts[k], start: k ? oe.marks[1].t0 - 0.05 : e0 - 0.1, end: k ? T.outro.end - 0.8 : oe.marks[1] ? oe.marks[1].t0 - 0.05 : T.outro.end - 0.8 };
+      } else {
+        bb = { text: 'See you tomorrow!', start: T.outro.start + 6.6, end: T.outro.end - 0.8 };
+      }
     }
+    const minX = sg.type === 'intro' ? 1000 : sg.type === 'outro' ? 1240 : 0;
+    if (minX) { if (bm) bm.minX = minX; if (bb) bb.minX = minX; }
     return { m, b, bm, bb };
   }
 
@@ -741,11 +763,20 @@
   function drawBubble(id, textId, bubble, place, st, t) {
     const bub = $(id);
     if (bubble && t >= bubble.start && t < bubble.end) {
-      if (bubbleCache.get(id) !== bubble.text) { bubbleCache.set(id, bubble.text); $(textId).textContent = bubble.text; }
+      const minX = bubble.minX || 20;
+      const key = bubble.text + '|' + minX;
+      if (bubbleCache.get(id) !== key) {
+        bubbleCache.set(id, key);
+        $(textId).textContent = bubble.text;
+        // keep clear of the intro copy / outro card; long lines wrap instead of covering them
+        bub.style.maxWidth = minX > 20 ? `${1900 - minX}px` : '';
+        bub.style.whiteSpace = minX > 20 ? 'normal' : '';
+        bub.style.textAlign = minX > 20 ? 'center' : '';
+      }
       const k = pop(seg(t, bubble.start, bubble.start + 0.35)) * (1 - seg(t, bubble.end - 0.2, bubble.end));
       const headTop = place.by - (438 - 60 + (st.jump || 0)) * place.s;
       const w = bub.offsetWidth;
-      const x = Math.max(20, Math.min(1900 - w, place.cx - w / 2));
+      const x = Math.max(minX, Math.min(1900 - w, place.cx - w / 2));
       const tail = place.cx - x;
       bub.style.setProperty('--tail', tail.toFixed(1) + 'px');
       const y = headTop - bub.offsetHeight - 26 + Math.sin(t * 2.4) * 4;
@@ -812,6 +843,10 @@
     let fs = 128; title.style.fontSize = fs + 'px';
     while (fs > 56 && (title.scrollWidth > title.clientWidth + 1 || title.offsetHeight > fs * 1.05 * 1.1)) { fs -= 6; title.style.fontSize = fs + 'px'; }
     const recap = $('outroRecap'); const cta = $('cta');
+    // the subscribe button stays on one line: shrink its text for long handles
+    cta.style.whiteSpace = 'nowrap';
+    let fz = parseFloat(getComputedStyle(cta).fontSize); const hd = $('ctaHandle'); let hz = 26;
+    while (cta.scrollWidth > cta.clientWidth + 1 && fz > 18) { fz -= 1; hz = Math.max(18, hz - 1); cta.style.fontSize = fz + 'px'; hd.style.fontSize = hz + 'px'; }
     let cs = 22;
     const over = () => recap.offsetTop + recap.offsetHeight > cta.offsetTop - 18;
     while (over() && cs > 15) { cs -= 1; recap.querySelectorAll('.chip').forEach((c) => { c.style.fontSize = cs + 'px'; }); }

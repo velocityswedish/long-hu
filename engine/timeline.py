@@ -55,7 +55,29 @@ def _phrase_item(chapter_index, number, phrase, clip, start):
     }
 
 
-def build_timeline(chapters: list) -> dict:
+INTRO_NATIVE_AT = 2.2     # mascot greets in the target language
+INTRO_EN_GAP = 0.35       # then the buddy welcomes viewers to the channel
+OUTRO_NATIVE_AT = 1.0
+OUTRO_EN_AT = 6.6
+
+
+def _vo(clip, start):
+    """Place a voice-over clip: absolute word clocks plus the time each sentence starts and ends."""
+    words = [{"t0": round(start + w["start"], 3), "t1": round(start + w["end"], 3)} for w in clip["words"]]
+    end = words[-1]["t1"] if words else start + clip["duration"]
+    # word index where each sentence starts, so the bubble can follow the speech
+    counts = [len(p.split()) for p in clip["parts"]]
+    marks, i = [], 0
+    for n in counts:
+        a = words[min(i, len(words) - 1)]["t0"] if words else start
+        i += n
+        b = words[min(i, len(words)) - 1]["t1"] if words else end
+        marks.append({"t0": round(a, 3), "t1": round(b, 3)})
+    return {"path": str(clip["path"]), "start": round(start, 3), "end": round(end, 3),
+            "words": words, "parts": clip["parts"], "marks": marks}
+
+
+def build_timeline(chapters: list, voiceover: dict | None = None) -> dict:
     sfx = [
         {"t": 0.45, "kind": "whoosh", "gain": 0.5},
         {"t": 1.05, "kind": "pop", "gain": 0.45},
@@ -70,7 +92,17 @@ def build_timeline(chapters: list) -> dict:
 
     items = []
     chapter_items = []
-    cursor = config.INTRO_DURATION
+    voiceover = voiceover or {}
+    voice = {}
+    intro_len = config.INTRO_DURATION
+    en_at = INTRO_NATIVE_AT + 1.4
+    if voiceover.get("intro_native"):
+        voice["intro_native"] = _vo(voiceover["intro_native"], INTRO_NATIVE_AT)
+        en_at = voice["intro_native"]["end"] + INTRO_EN_GAP
+    if voiceover.get("intro_en"):
+        voice["intro_en"] = _vo(voiceover["intro_en"], en_at)
+        intro_len = max(intro_len, voice["intro_en"]["end"] + 0.9)
+    cursor = intro_len
 
     for ci, chapter in enumerate(chapters):
         intro_start = cursor
@@ -119,6 +151,12 @@ def build_timeline(chapters: list) -> dict:
 
     outro_start = cursor
     outro_end = outro_start + config.OUTRO_DURATION
+    if voiceover.get("outro_native"):
+        voice["outro_native"] = _vo(voiceover["outro_native"], outro_start + OUTRO_NATIVE_AT)
+    if voiceover.get("outro_en"):
+        en_out = max(outro_start + OUTRO_EN_AT, voice.get("outro_native", {}).get("end", 0) + 0.8)
+        voice["outro_en"] = _vo(voiceover["outro_en"], en_out)
+        outro_end = max(outro_end, voice["outro_en"]["end"] + 1.6)
 
     sfx.extend([
         {"t": round(outro_start + 0.3, 3), "kind": "success", "gain": 0.65},
@@ -168,7 +206,8 @@ def build_timeline(chapters: list) -> dict:
             "encouragement": lang.get("encouragement", ""),
             "praise": lang.get("praise") or [lang.get("encouragement", "")],
         },
-        "intro": {"start": 0.0, "end": config.INTRO_DURATION},
+        "intro": {"start": 0.0, "end": round(intro_len, 3)},
+        "voice": voice,
         "chapters": chapter_items,
         "phrases": items,
         "outro": {"start": round(outro_start, 3), "end": round(outro_end, 3)},
