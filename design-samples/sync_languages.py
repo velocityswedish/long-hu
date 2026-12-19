@@ -20,7 +20,7 @@ ROOT = SRC.parent
 
 SHARED = [
     "build.py", "engine/tts.py", "engine/content.py", "engine/audio.py", "engine/timeline.py", "engine/thumbnails.py", "engine/renderer.py", "engine/render_chunk.py",
-    "scene/index.html", "scene/style.css", "scene/scene.js", "scene/icons.js", "scene/thumb.html",
+    "scene/index.html", "scene/banner.html", "design-samples/banner.py", "scene/style.css", "scene/scene.js", "scene/icons.js", "scene/thumb.html",
     "scene/mascots.js", "scene/mascots2.js", "scene/worlds.js", "scene/worlds2.js", "scene/worlds3.js",
     "design-samples/make_samples.py", "design-samples/e2e_test.py", "design-samples/audit.py", "design-samples/README.md",
     "design-samples/sync_languages.py",
