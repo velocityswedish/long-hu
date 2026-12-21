@@ -23927,7 +23927,399 @@
       "transliteration": "SUlyos ÉGES van a HATAMON.",
       "category": "Emergency & Health",
       "generated_at": "2026-12-20T15:01:53.881516"
+    },
+    {
+      "english": "I made the first move.",
+      "hungarian": "Én tettem meg az első lépést.",
+      "transliteration": "En TETTEM meg az ELSO lepest.",
+      "category": "Success",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I clarified the goal in minutes.",
+      "hungarian": "Pár perc alatt tisztáztam a célt.",
+      "transliteration": "Par PERC alatt TISZTAZTAM a CELT.",
+      "category": "Success",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I turned doubt into a plan.",
+      "hungarian": "A kételyt tervvé alakítottam.",
+      "transliteration": "A KEETelyt tervve ALAKITOttam.",
+      "category": "Success",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I negotiated like it mattered.",
+      "hungarian": "Úgy tárgyaltam, mintha számítana.",
+      "transliteration": "Ugy TARGYALTAM, MINtha SZAMITANA.",
+      "category": "Success",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I asked the right question.",
+      "hungarian": "Feltettem a jó kérdést.",
+      "transliteration": "FELTETTEM a JÓ KERdesT.",
+      "category": "Success",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I made space for the breakthrough.",
+      "hungarian": "Teret adtam a áttörésnek.",
+      "transliteration": "TERet ADtam az ATTÖresnek.",
+      "category": "Success",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I kept it simple and delivered.",
+      "hungarian": "Egyszerűen csináltam, és kész lett.",
+      "transliteration": "EGYSZERuen CSINALtam, es KESZ lett.",
+      "category": "Success",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I’ll do it with shaking confidence.",
+      "hungarian": "Ezt remegő bátorsággal is megteszem.",
+      "transliteration": "Ezt REMEGO BÁTORSÁGGAL is megteszem.",
+      "category": "Courage",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I can face the hard silence.",
+      "hungarian": "A nehéz csönddel is tudok szembenézni.",
+      "transliteration": "A NEmhéz CSONDDEL is tudok szembenézni.",
+      "category": "Courage",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I’m brave enough to try again.",
+      "hungarian": "Elég bátor vagyok, hogy újra próbáljam.",
+      "transliteration": "ELég BÁTOR vagyok, hogy ÚJRA próbáljam.",
+      "category": "Courage",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I’ll set a boundary, calmly.",
+      "hungarian": "Nyugodtan is meg tudom húzni a határt.",
+      "transliteration": "NYUGODTAN is meg tudom húzni a HATÁRT.",
+      "category": "Courage",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I won’t apologize for taking up space.",
+      "hungarian": "Nem fogok elnézést kérni, hogy létezem és számítok.",
+      "transliteration": "Nem FOGOK elnézést KÉRni, hogy LÉTEZEM és SZÁmítok.",
+      "category": "Courage",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I’ll make the call I’m avoiding.",
+      "hungarian": "Meg fogom tenni azt a hívást, amit halogatok.",
+      "transliteration": "Meg FOGom tenni azt a HÍVÁSt, amit HAlogatok.",
+      "category": "Courage",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I trust my next small step.",
+      "hungarian": "Bízom a következő kicsi lépésben.",
+      "transliteration": "BÍzom a KÖVETKEZŐ kicsi LÉPÉSben.",
+      "category": "Courage",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I sketch it like a storyboard.",
+      "hungarian": "Úgy vázolom fel, mintha filmelőzetes lenne.",
+      "transliteration": "Ugy vazolom fel, mintha filmelozetes lenne",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I turn feedback into a design sprint.",
+      "hungarian": "A kapott visszajelzést gyors tervezési sprintté alakítom.",
+      "transliteration": "A kapott visszajelzést gyos tervezesi sprintte alakitom",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I ask, what would surprise the user?",
+      "hungarian": "Azt kérdezem, mi lepné meg a felhasználót.",
+      "transliteration": "Azt kerdezem, mi lepne meg a felhasznalot",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I change the medium, then the idea.",
+      "hungarian": "Médiumot váltok, és ezzel jön az új ötlet.",
+      "transliteration": "Mediumot valtok, es ezzel jon az uj otlet",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I build one tiny prototype right now.",
+      "hungarian": "Most rögtön összerakok egy apró prototípust.",
+      "transliteration": "Most rogtan osszerakok egy apro prototipust",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I write the opposite claim, first.",
+      "hungarian": "Először megfogalmazom az ellenkező állítást.",
+      "transliteration": "Eloszor megfogalmazom az ellenkezo allitast",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I use everyday objects as metaphors.",
+      "hungarian": "Hétköznapi tárgyakat használok metaforának.",
+      "transliteration": "Hetkoznapi targyakat hasznalok metaforanak",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "How do I order at the counter?",
+      "hungarian": "Hogyan kell rendelni a pultnál?",
+      "transliteration": "HOGYAN kell RENdelni a PULTNÁL?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "Is there free refills for drinks?",
+      "hungarian": "Van ingyen után töltés az italokra?",
+      "transliteration": "Van INgyen UTÁN töltés az ITALOkra?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "What kind of bread do you serve?",
+      "hungarian": "Milyen kenyeret adtok az ételhez?",
+      "transliteration": "MIlyen KENyereT adtok az ETeLHEZ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "Can I get it without spicy?",
+      "hungarian": "Kaphatok csípősség nélkül?",
+      "transliteration": "KAPHAtok CSÍPősség NÉLKÜL?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "Do you have a dairy-free dessert?",
+      "hungarian": "Van tejmentes desszert?",
+      "transliteration": "Van TEJmenTes DESSZert?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "Is your tap water safe here?",
+      "hungarian": "Ihatok csapvizet itt?",
+      "transliteration": "IHA-tok CSAPvizet ITt?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "Can I get extra bread on the side?",
+      "hungarian": "Kaphatok mellé még több kenyeret?",
+      "transliteration": "KAPHAtok MELLÉ még TÖBB KENyeret?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I trust myself to learn as I go.",
+      "hungarian": "Bízom magamban, hogy tanulok menet közben.",
+      "transliteration": "BIZOM MAGAMBAN, HOGY TANULOK MENET KÖZBEN.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I pick the next right thing.",
+      "hungarian": "A következő jó lépést választom.",
+      "transliteration": "A KÖVETKEZŐ JÓ LÉPÉST VÁLASZTOM.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "Today I set a gentle boundary.",
+      "hungarian": "Ma finom határt húzok meg.",
+      "transliteration": "MA FINOM HATÁRT HÚZOK MEG.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I allow rest to be productive.",
+      "hungarian": "A pihenést is produktívnek engedem.",
+      "transliteration": "A PIHENÉST IS PRODUKTÍVNEK ENG EDEM.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I let compliments land without deflecting.",
+      "hungarian": "A dicséreteket nem hárítom el, hagyom hatni.",
+      "transliteration": "A DICSÉRETEKET NEM HÁRÍTOM EL, HAGYOM HATNI.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I choose honesty over self-protection.",
+      "hungarian": "Az őszinteséget választom, nem a védekezést.",
+      "transliteration": "AZ ŐSZIN TESÉGET VÁLASZTOM, NEM A VÉDEKEZÉST.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I tidy one small space now.",
+      "hungarian": "Most rendbe teszek egy kis teret.",
+      "transliteration": "MOST RENDBE TESZEK EGY KIS TERET.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "You’re bold, I like that.",
+      "hungarian": "Elég bátor vagy, tetszik.",
+      "transliteration": "Elég BAJTOr vagy, TETSzik.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I feel a real spark here.",
+      "hungarian": "Itt tényleg megvan a kémia.",
+      "transliteration": "Itt TÉNyleg MEGvan a KÉMia.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "Should we meet again this week?",
+      "hungarian": "Találkozzunk újra valamikor ezen a héten?",
+      "transliteration": "TALÁlkozzunk ÚJra valaMikor Ezen a héten?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "What’s your ideal first date?",
+      "hungarian": "Mi lenne a tökéletes első randid?",
+      "transliteration": "MI lenne a TÖKéletes elSŐ randid?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I’m a great listener, promise.",
+      "hungarian": "Jó hallgató vagyok, ígérem.",
+      "transliteration": "JÓ HALLgaTÓ vaGYO K, iGÉRem.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "Let’s try something a little spontaneous.",
+      "hungarian": "Próbáljunk ki valami spontán dolgot.",
+      "transliteration": "PRÓbáljunk ki vaLAMI SPONtán dolgot.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "Are you comfortable with a hug?",
+      "hungarian": "Megölelhetem, ha oké neked?",
+      "transliteration": "MEgöLÉHETem, ha oKÉ neked?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I need a clear purpose for today.",
+      "hungarian": "Egyértelmű célra van szükségem ma.",
+      "transliteration": "Egy ERTelmu CELre van SZUKsegem ma.",
+      "category": "Purpose",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "Let’s turn intention into a decision.",
+      "hungarian": "Fordítsuk az elhatározást konkrét döntésre.",
+      "transliteration": "For DITSuk az elHATaROZast KONkret DONTesre.",
+      "category": "Purpose",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "What’s the real end goal here?",
+      "hungarian": "Mi a valódi végcél itt, most?",
+      "transliteration": "Mi a vaLOdi VEGcEL itt, most?",
+      "category": "Purpose",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I want my actions to match my goal.",
+      "hungarian": "A tetteim passzoljanak a célomhoz.",
+      "transliteration": "A TETteim PASSzoljanak a CELomhoz.",
+      "category": "Purpose",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "Help me choose the purpose, not noise.",
+      "hungarian": "Segíts kiválasztani a célt, ne a zajt.",
+      "transliteration": "Segits KIVA lasztani a CELt, ne a zajt.",
+      "category": "Purpose",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I’m aiming for progress with meaning.",
+      "hungarian": "Olyan előrelépést akarok, aminek van értelme.",
+      "transliteration": "Olyan ELOre LEpesT akarok, aminek van ERtelme.",
+      "category": "Purpose",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "Let’s keep the end in mind.",
+      "hungarian": "Tartsuk szem előtt a végeredményt.",
+      "transliteration": "TARtsuk SZEM elott a VE gEREDmenyt.",
+      "category": "Purpose",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I can do hard things, today.",
+      "hungarian": "Ma is képes vagyok a nehéz dolgokra.",
+      "transliteration": "Ma is KÉPes vagyok a NÉHÉz dolgokra.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "My best comes in small steps.",
+      "hungarian": "A legjobbom apró lépésekkel érkezik.",
+      "transliteration": "A legjobbom APRAó lépésekkel ÉRkezik.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I speak with a calm intention.",
+      "hungarian": "Nyugodt szándékkal szólok.",
+      "transliteration": "NYugodt SZÁndékkal SZÓlok.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I let doubt pass without steering.",
+      "hungarian": "A kételyt átengedem, nem én irányítom.",
+      "transliteration": "A KÉtelyt Átengedem, nem Én Irányítom.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I deserve respect, starting now.",
+      "hungarian": "Tisztelet jár nekem, már most.",
+      "transliteration": "TISZtelet JÁr nekem, MÁr most.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I choose honesty over impressing people.",
+      "hungarian": "Az őszinteséget választom az imponálás helyett.",
+      "transliteration": "Az ŐsziNESéget VÁlasztom az imponálás HElyett.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T18:31:59.420167"
+    },
+    {
+      "english": "I ask for help when I need it.",
+      "hungarian": "Segítséget kérek, ha szükségem van rá.",
+      "transliteration": "SEGítséget kérék, ha SZÜkségem van rá.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T18:31:59.420167"
     }
   ],
-  "last_updated": "2026-12-20T15:01:53.881516"
+  "last_updated": "2026-12-21T18:31:59.420167"
 }
