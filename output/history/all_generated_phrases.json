@@ -25103,7 +25103,399 @@
       "transliteration": "KIMen-tem a LEvegore, ES KITA'rult a gondolATAIM sora.",
       "category": "Inspiration",
       "generated_at": "2026-12-23T16:14:25.390844"
+    },
+    {
+      "english": "Can I buy tickets on board?",
+      "hungarian": "Vásárolhatok jegyet a járművön?",
+      "transliteration": "VÁSÁROLhatok JEGYET a JÁRMŰvön?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Does this line run all day?",
+      "hungarian": "Ezen a vonalon egész nap járnak?",
+      "transliteration": "EZEn a VONAlon EGSZ nap JÁRnak?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Will this bus be late today?",
+      "hungarian": "Késni fog ez a busz ma?",
+      "transliteration": "KÉSni fog EZ a BUSZ ma?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Which direction is downtown from here?",
+      "hungarian": "Erre megy a belváros?",
+      "transliteration": "ERre MEGY a BELváros?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Is the last stop nearby?",
+      "hungarian": "A végállomás itt közel van?",
+      "transliteration": "A VÉGállomás ITT közel van?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Do you know this stop name?",
+      "hungarian": "Tudja, mi a megálló neve?",
+      "transliteration": "TUDja, mi a MEGálló NEVE?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Is there a real-time arrivals board?",
+      "hungarian": "Van kijelző az érkezésekhez?",
+      "transliteration": "Van KIjelző az ÉRkezésekhez?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "I brew coffee like a hobby.",
+      "hungarian": "Szeretek hobbi szinten kávét főzni.",
+      "transliteration": "Szeretek HOBBI szinten KÁVÉT főzni.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "I try pottery classes, once a week.",
+      "hungarian": "Hetente egyszer agyagozós foglalkozásra járok.",
+      "transliteration": "Hetente egyszer AGYAGOZÓS foglalkozásra JÁROK.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "I restore old furniture on weekends.",
+      "hungarian": "A hétvégén régi bútort újítok fel.",
+      "transliteration": "A hétvÉGÉN régi BÚTORT újítok FEL.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "I go birdwatching at sunrise.",
+      "hungarian": "Hajnalban madarakat figyelek.",
+      "transliteration": "HAJnalban MADARAKAT figyelek.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "I practice calligraphy with thick ink.",
+      "hungarian": "Kövér tintával kalligrafiát gyakorlok.",
+      "transliteration": "KÖVÉR tintával KALLIGRAFIÁT GYAKORLOK.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "I make my own scented candles.",
+      "hungarian": "Saját illatos gyertyát készítek.",
+      "transliteration": "SAJÁT illatos GYERTYÁT készítek.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "I try rock climbing indoors after work.",
+      "hungarian": "Munka után bent mászok sziklafalon.",
+      "transliteration": "Munka UTÁN bent MÁSZOK sziklafALON.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "I feel my breath in my chest",
+      "hungarian": "Érzem a levegőt a mellkasomban.",
+      "transliteration": "ErZEM a leVeGőt a mellKaSOMban.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "I notice what my mind is doing",
+      "hungarian": "Észreveszem, mit csinál most az eszem.",
+      "transliteration": "ÉszreVeSZEM, mit csinÁL most az eszem.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "I ground myself with one slow look",
+      "hungarian": "Visszatalálok a jelenbe egy lassú pillantással.",
+      "transliteration": "VisszaTALÁLOK a JElenbe egy lassú pilLANtásSAL.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Let the moment land, just like this",
+      "hungarian": "Hagyd, hogy ez a pillanat megszálljon, így is elég.",
+      "transliteration": "HaGyd, hogy ez a pilLanat megSZÁLLjon, így is ELEG.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "I unclench my hands, now",
+      "hungarian": "Oldom a kezem feszültségét, most.",
+      "transliteration": "OLdom a keZEM feSZÜltSÉGét, most.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "What are you sensing right now, really?",
+      "hungarian": "Most tényleg mit érzel, mi történik benned?",
+      "transliteration": "Most téNYleg mit ÉRzel, mi TÖRtéNIK ben-ned?",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "I soften my eyes, no effort",
+      "hungarian": "Megpuhítom a tekintetemet, erőlködés nélkül.",
+      "transliteration": "megPUHÍtom a TEkinTEteMET, erŐLköDÉS nélKÜL.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "How do I start a HIIT workout?",
+      "hungarian": "Hogyan kezdek el egy HIIT edzést, kérlek?",
+      "transliteration": "Hogyan kezdek el egy HIIT edzést, kérlek?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Where can I stretch my calves?",
+      "hungarian": "Hol tudom kinyújtani a vádlimat?",
+      "transliteration": "Hol tudom kinyújtani a vádlimat?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Can I get a spot for squats?",
+      "hungarian": "Tudsz segíteni, hogy biztonságosan guggoljak?",
+      "transliteration": "Tudsz segíteni, hogy biztonságosan guggoljak?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "What’s the best way to breathe?",
+      "hungarian": "Mi a legjobb módja a légzésnek edzés közben?",
+      "transliteration": "Mi a legjobb módja a légzésnek edzés közben?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Is there a class for beginners?",
+      "hungarian": "Van kezdőknek való csoportos óra?",
+      "transliteration": "Van kezdőknek való csoportos óra?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "How do I use the cable machine?",
+      "hungarian": "Meg tudod mutatni, hogyan kell használni a kötélgépet?",
+      "transliteration": "Meg tudod mutatni, hogyan kell használni a kötélgépet?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Can I check my form on video?",
+      "hungarian": "Le tudjuk videózni egy kicsit a gyakorlatot, hogy lássam a formám?",
+      "transliteration": "Le tudjuk videózni egy kicsit a gyakorlatot, hogy lássam a formám?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Come on, say the real thing.",
+      "hungarian": "Na, mondd ki a tutit, ne kerülgesd.",
+      "transliteration": "Na, MÓNDD KI a TUTIT, ne KÜLJEGESD.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "That’s a little too sketchy, dude.",
+      "hungarian": "Ez kicsit túl gyanús, tesó.",
+      "transliteration": "Ez KICSiT TÚL gyanús, TESÓ.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "I’m not mad, just surprised.",
+      "hungarian": "Nem vagyok dühös, csak meg vagyok lepve.",
+      "transliteration": "Nem VAGYOK DÜHÖS, csak MEG VAGYOK LEPVE.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "No way, you’re serious, right?",
+      "hungarian": "Ugyan már, tényleg komolyan mondod?",
+      "transliteration": "Ugyan MÁR, TÉNYLEG KOMOLYAN MondoD?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Let’s be real for a second.",
+      "hungarian": "Legyünk őszinték egy pillanatra.",
+      "transliteration": "LEGYÜNK ŐSZINték egy PiLLANATra.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "That tracks, honestly. I get it.",
+      "hungarian": "Ez stimmel, őszintén, értem.",
+      "transliteration": "Ez STIMmel, ŐSZINtén, ÉRtem.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "I heard you, but explain more.",
+      "hungarian": "Oké, hallottam, de akkor mondj többet.",
+      "transliteration": "Oké, HALLottam, de akKOR MOndj TÖBBET.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Hi, I’m glad you’re here today.",
+      "hungarian": "Szia, örülök, hogy ma itt vagy.",
+      "transliteration": "Szia, ORÜLÖK, HOGY ma Itt vagy.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "It’s been a while, how are you?",
+      "hungarian": "Rég láttalak, hogy vagy?",
+      "transliteration": "RÉG LÁTTALAK, hogy VAGY?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Welcome, I’m really happy to meet you.",
+      "hungarian": "Üdvözlöm, nagyon örülök, hogy találkozhattunk.",
+      "transliteration": "Üdvözlöm, NAGYON örülök, hogy TALÁLKOZHATTUNK.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Good morning, nice to see you in person.",
+      "hungarian": "Jó reggelt, örülök, hogy személyesen látlak.",
+      "transliteration": "JÓ REggELT, örülök, hogy SZEMÉLYESEN lák-lak.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Hi! I’m excited to connect with you.",
+      "hungarian": "Szia! Nagyon várom, hogy megismerjelek.",
+      "transliteration": "Szia! NAGYON VÁROM, hogy MEGISMERJELEK.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Great to meet you, tell me about yourself.",
+      "hungarian": "Örülök, hogy megismerhetlek, mesélj magadról.",
+      "transliteration": "ÖRÜLÖK, hogy MEGISMERHETLEK, MESÉLJ magadról.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Your name really fits you, by the way.",
+      "hungarian": "Egyébként a neved igazán jól áll neked.",
+      "transliteration": "Egyébként a NEVED IGaZÁN jól ÁLL neked.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "How can I avoid bank fees?",
+      "hungarian": "Hogyan tudom elkerülni a banki díjakat?",
+      "transliteration": "Hogyan TUDOM elkerülni a BANKI DIJakat?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Is there a minimum balance?",
+      "hungarian": "Van minimális számlaegyenleg?",
+      "transliteration": "Van minimális SZÁMLAEgyeNLEG?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Where can I get a bank statement?",
+      "hungarian": "Hol tudok bankszámlakivonatot kérni?",
+      "transliteration": "HOL tudok bankszámlakivonatot KÉRni?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Can I change my account address?",
+      "hungarian": "Meg tudom változtatni a lakcímemet?",
+      "transliteration": "MEG tudom válTOZTATni a LAKcímemet?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "I need a tax receipt for my transfer.",
+      "hungarian": "Számlára van szükségem az átutalásról az adóhoz.",
+      "transliteration": "SZÁmlára van SÜKSÉGem az átutalásrÓL az ADOhoz.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "What are your bank office hours?",
+      "hungarian": "Mikor van nyitva a bankfiók?",
+      "transliteration": "MIkor van NYITva a BANKfiók?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Can I pay my bill by transfer?",
+      "hungarian": "Ki tudom fizetni a csekket átutalással?",
+      "transliteration": "KI tudom FIZetni a CSEkket átutalással?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "What traditions do you keep year-round?",
+      "hungarian": "Milyen hagyományokat őriztek egész évben is?",
+      "transliteration": "Milyen hagyomanyokat ORIZtek egesz evben IS?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "How do you welcome guests during holidays?",
+      "hungarian": "Hogyan fogadjátok a vendégeket az ünnepeken?",
+      "transliteration": "Hogyan FOGadjátok a VENDégeket az UNnepeken?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Do you have a family harvest ritual?",
+      "hungarian": "Van valamilyen családi aratási szokásotok?",
+      "transliteration": "Van VALamilyen csaladi ARAtasi szokasotok?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "What do you do on the first snow?",
+      "hungarian": "Mit szoktatok csinálni az első hóeséskor?",
+      "transliteration": "Mit SZOKtatok CSiNALni az ELSŐ hóeséskor?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Is there a local custom for weddings?",
+      "hungarian": "Milyen helyi szokás szokott lenni a lakodalomban?",
+      "transliteration": "MIilyen HELyi SZOKas szokott LEnni a LAKodalomban?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "Do you say a prayer at sunrise?",
+      "hungarian": "Mondotok imát napfelkeltekor is?",
+      "transliteration": "MondoKtok IMAt napfelKELtekor is?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T16:04:38.151896"
+    },
+    {
+      "english": "What’s the tradition behind the first glass?",
+      "hungarian": "Mi a szokás lényege az első pohárnál?",
+      "transliteration": "Mi a SZOKas LEnyege az ELSŐ pohárnál?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T16:04:38.151896"
     }
   ],
-  "last_updated": "2026-12-23T16:14:25.390844"
+  "last_updated": "2026-12-24T16:04:38.151896"
 }
