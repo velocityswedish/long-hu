@@ -1423,7 +1423,39 @@
     {
       "category": "Cultural Traditions",
       "date": "2026-12-24"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Friendship",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Joy",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2026-12-25"
     }
   ],
-  "last_updated": "2026-12-24T16:04:38.169704"
+  "last_updated": "2026-12-25T16:40:05.244980"
 }
