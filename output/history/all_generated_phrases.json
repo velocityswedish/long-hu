@@ -27847,7 +27847,399 @@
       "transliteration": "ORulok, hogy MEgismerhetlek, FIGyelek",
       "category": "Meeting People & Greetings",
       "generated_at": "2026-12-30T16:46:48.970572"
+    },
+    {
+      "english": "How can I check my balance?",
+      "hungarian": "Hogyan tudom ellenőrizni az egyenlegemet?",
+      "transliteration": "HOgyan tudom ellenőrizni az EGYENlegemet?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "I need a cashier's check",
+      "hungarian": "Pénztári csekket szeretnék, kérem.",
+      "transliteration": "PÉNZtári CSEkket szeretnék, kérem.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Can I pay my rent here?",
+      "hungarian": "El tudom itt fizetni a lakbért?",
+      "transliteration": "El tudom ITT fizetni a LAKbért?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Is my card contactless enabled?",
+      "hungarian": "Be van kapcsolva a kártyaérintés nélküli fizetés?",
+      "transliteration": "BE van kapcsolva a KÁRTyaérintés NÉlküli FIZetés?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "My card was declined, why?",
+      "hungarian": "Elutasították a kártyámat, miért?",
+      "transliteration": "Elutasították a KÁRTyámat, MIÉRT?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Can I set up automatic payments?",
+      "hungarian": "Be tudok állítani automatikus átutalást?",
+      "transliteration": "Be tudok ÁLLítani automatikus ÁTUTalást?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "What is a card replacement fee?",
+      "hungarian": "Mennyibe kerül a kártya csere?",
+      "transliteration": "MENnyibe KERÜl a KÁRTya CSERE?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Honestly, that’s actually pretty normal.",
+      "hungarian": "Őszintén, ez elég normális.",
+      "transliteration": "Oszinten, ez elég NOR-má-lis.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Wait, you’re serious, right now?",
+      "hungarian": "Várj, tényleg most mondod ezt?",
+      "transliteration": "Varj, TÉN-yleg most MON-dod ezt?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "No worries, we’ll sort it out.",
+      "hungarian": "Semmi gond, majd elintézzük.",
+      "transliteration": "Sem-mi gond, majd E-LIN-tézzük.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "That’s a solid point, though.",
+      "hungarian": "Na ez egy elég jó pont, azért.",
+      "transliteration": "Na ez egy e-lég jó PONT, aZÉRT.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "I’m just checking, is this true?",
+      "hungarian": "Csak rákérdezek, tényleg így van?",
+      "transliteration": "Csak rá-KÉR-dek, TÉN-yleg így VAN?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Come on, don’t overthink it.",
+      "hungarian": "Ugyan, ne agyalj ezen túl.",
+      "transliteration": "U-gyan, ne A-GYALJ eze n TÚL.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Alright, we’ll meet in an hour.",
+      "hungarian": "Oké, akkor egy óra múlva találkozunk.",
+      "transliteration": "O-ké, ak-kor EGY ó-ra MÚL-va TA-lál-ko-zunk.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "I have a flight, where do I wait?",
+      "hungarian": "Van járatom, hol várakozhatok?",
+      "transliteration": "Van JÁRATOM, hol VÁRAKOZHATOK?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Can I change my seat?",
+      "hungarian": "Tudok ülőhelyet cserélni?",
+      "transliteration": "TUdok ÜLŐhelyet CSerélni?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "My baggage is damaged, help please.",
+      "hungarian": "Sérült a poggyászom, kérlek, segíts.",
+      "transliteration": "SÉRÜLT a POGGYÁSZOM, kérlek, SEGÍTS.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Do you have a drinking fountain nearby?",
+      "hungarian": "Van közeli ivókút?",
+      "transliteration": "Van KÖZELi IVÓkút?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "I think my gate changed, what now?",
+      "hungarian": "Azt hiszem, változott a kapu, mit tegyek?",
+      "transliteration": "Azt HISZem, VÁLTOZOTT a KAPU, MIT TEGYEK?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Where are the escalators to departures?",
+      "hungarian": "Merre vannak a mozgólépcsők a indulásokhoz?",
+      "transliteration": "MERre vannak a MOZGÓlépcsők az INDULÁsokhoz?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Is my flight domestic or international?",
+      "hungarian": "Belföldi vagy nemzetközi a járatom?",
+      "transliteration": "Belföldi vagy NEMzetközi a JÁRATom?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Joy in my morning cup, quietly.",
+      "hungarian": "Öröm a reggeli csészémben, halkan.",
+      "transliteration": "Oeröm a reggeli cseszémben, halkan.",
+      "category": "Joy",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "I notice joy when I pause.",
+      "hungarian": "Észreveszem az örömöt, amikor megállok.",
+      "transliteration": "Észórevészem az örömöt, amikor megállok.",
+      "category": "Joy",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Joy shows up in small wins.",
+      "hungarian": "Az öröm ott van a kis győzelmekben.",
+      "transliteration": "Az öröm ott van a kis győzelmekben.",
+      "category": "Joy",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Joy is hearing my name kindly.",
+      "hungarian": "Öröm, amikor kedvesen mondják a nevem.",
+      "transliteration": "Oeröm, amikor kedvesen mondják a névemet.",
+      "category": "Joy",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "I choose curiosity over worry today.",
+      "hungarian": "Ma a kíváncsiságot választom a szorongás helyett.",
+      "transliteration": "Ma a kíváncsiságot választom a szorongás helyett.",
+      "category": "Joy",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Joy arrives when I ask for help.",
+      "hungarian": "Öröm jön, amikor segítséget kérek.",
+      "transliteration": "Oeröm jön, amikor segítséget kérek.",
+      "category": "Joy",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Joy tastes like fresh fruit and sunlight.",
+      "hungarian": "Az öröm íze friss gyümölcs és napfény.",
+      "transliteration": "Az öröm íze friss gyümölcs és napfény.",
+      "category": "Joy",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Do you have anything under 10,000 forints?",
+      "hungarian": "Van valami 10 000 forint alatt?",
+      "transliteration": "Van VAlami tiZ Ezer foRINT alatt?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Can I see the current receipt total?",
+      "hungarian": "Megmutatnád a végösszeget a blokk szerint?",
+      "transliteration": "MegmUtnáD a vÉGösszeget a blOkk sZeRint?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Do you match lower prices elsewhere?",
+      "hungarian": "Tudjátok áregyezni egy olcsóbb ajánlattal?",
+      "transliteration": "TuDOTok ÁRegyeZNI egy olcSóbb AjÁNLattal?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Can I buy online and pick up here?",
+      "hungarian": "Meg tudom rendelni online, és átvehetem itt?",
+      "transliteration": "Meg tudom RENdelni onLÁn, és Átvehetem ITt?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Is there a bulk discount for more?",
+      "hungarian": "Ha többet viszek, van kedvezmény?",
+      "transliteration": "Ha TÖbbet viSZek, van keDVEZmény?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Do you have price tags for each item?",
+      "hungarian": "Minden terméken külön van árcédula?",
+      "transliteration": "MinDEN terMÉKen küLÖn van ÁrcÉduLA?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "How much is express delivery, please?",
+      "hungarian": "Mennyi az expressz kiszállítás díja?",
+      "transliteration": "MENnyi az exPRESSZ kISZÁLlíTÁS dÍja?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "You listen, then help me think.",
+      "hungarian": "Hallgatsz, aztán segítesz átgondolni.",
+      "transliteration": "Hallgatsz, AZTÁN segítesz ÁTGONDOLNI.",
+      "category": "Friendship",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Thanks for texting when you notice.",
+      "hungarian": "Köszi, hogy írsz, ha észreveszed.",
+      "transliteration": "KÖszi, hogy ÍRSZ, ha Észreveszed.",
+      "category": "Friendship",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "We can disagree and still be kind.",
+      "hungarian": "Meg tudunk vitatni mást, mégis kedvesek maradunk.",
+      "transliteration": "MEg tudunk vitatni MÁSt, mégis KEdvesek maradunk.",
+      "category": "Friendship",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "You remember details from months ago.",
+      "hungarian": "Emlékszel olyan részletekre is, ami már hónapok óta volt.",
+      "transliteration": "EMlékszel olyan RÉSZletekre is, ami már HÓnaPÓk óta volt.",
+      "category": "Friendship",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "You call me out, respectfully.",
+      "hungarian": "Felelősen szólsz rám, ha hibázom.",
+      "transliteration": "FEleLŐsen SZÓlsz rám, ha HIBáZOM.",
+      "category": "Friendship",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "I trust your silence, too.",
+      "hungarian": "A csendedben is bízom.",
+      "transliteration": "A CSENDEDben is BÍzom.",
+      "category": "Friendship",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Your humor always pulls me back.",
+      "hungarian": "A humorod mindig visszahúz.",
+      "transliteration": "A HUMOröd mindig VISSZahúz.",
+      "category": "Friendship",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "I make one plan for tomorrow",
+      "hungarian": "Készítek egy tervet holnapra, most.",
+      "transliteration": "KESzítek egy tervet HOLnapra, most.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "I review today, then release it",
+      "hungarian": "Áttekintem ma, aztán elengedem.",
+      "transliteration": "ÁTtekintem ma, AZtán ELengedem.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "I choose progress over perfect timing",
+      "hungarian": "Haladást választok, nem a tökéletes időzítést.",
+      "transliteration": "HALadást VÁlasztok, NEM a TÖkletes IDőzítést.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "I stop chasing, I start doing",
+      "hungarian": "Abbahagyom a keresést, és cselekszem.",
+      "transliteration": "ABbahagyom a KEResést, és CElek-szem.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "I write the problem, not the story",
+      "hungarian": "Felírom a problémát, nem a történetet.",
+      "transliteration": "FElirom a PROblémát, NEM a TÖrte-nE-tet.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "I tidy one promise in my head",
+      "hungarian": "Rendbe teszem egy fejben tartott ígéretemet.",
+      "transliteration": "RENdbe te-szem EGY fejben TARtott ÍGéretemet.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "I practice calm voice in tough moments",
+      "hungarian": "Gyakorlom a nyugodt hangot nehéz helyzetekben.",
+      "transliteration": "GYAkorlom a NYUgodt HAngot NEhéz helyzeTEKben.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Is it drizzly near you right now?",
+      "hungarian": "Most épp szitál nálatok?",
+      "transliteration": "Most EPP szital nalatok?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "The wind sounds louder today, huh?",
+      "hungarian": "Mintha ma hangosabb lenne a szél.",
+      "transliteration": "Mintha ma HANGOSABB lenne a szel.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "It feels like spring in the air.",
+      "hungarian": "Olyan tavaszszaga van a levegőnek.",
+      "transliteration": "Olyan tavaszSZAGA van a levegonek.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Do you have sunshine in your area?",
+      "hungarian": "Nálatok kisütött a nap?",
+      "transliteration": "Nalatok kisutott a nap?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "I think it might snow later.",
+      "hungarian": "Szerintem később eshet hó.",
+      "transliteration": "SZERINTem kesobb eshet ho.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "That cloud cover looks heavy, doesn't it?",
+      "hungarian": "Mintha nehéz felhők jönnének.",
+      "transliteration": "Mintha NEH Ez felhok jonnének.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "My umbrella is finally getting a workout.",
+      "hungarian": "Végre használatban az esernyőm.",
+      "transliteration": "Vegre hasznalatban az esernyom.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-31T16:58:26.406553"
     }
   ],
-  "last_updated": "2026-12-30T16:46:48.970572"
+  "last_updated": "2026-12-31T16:58:26.406553"
 }
