@@ -28239,7 +28239,399 @@
       "transliteration": "Vegre hasznalatban az esernyom.",
       "category": "Weather & Small Talk",
       "generated_at": "2026-12-31T16:58:26.406553"
+    },
+    {
+      "english": "Can I add an extra shot?",
+      "hungarian": "Kérhetek bele még egy adag eszpresszót?",
+      "transliteration": "KERhetek bele Még egy ADAG eszpresszót?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Is your hazelnut syrup homemade?",
+      "hungarian": "Házi a mogyorószirup, vagy bolti?",
+      "transliteration": "HÁzi a MOgyorósziRUP, vagy BOLti?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "What time is the breakfast menu?",
+      "hungarian": "Mikor van a reggeli kínálat?",
+      "transliteration": "MIkor van a REggeli KI-nálat?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Do you have a cheese croissant?",
+      "hungarian": "Tudsz adni sajtos kiflit vagy croissant-t?",
+      "transliteration": "TUDsz adni SAjtos kiflit vagy CROIssant-t?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "I want something not too sweet today.",
+      "hungarian": "Ma valami kevésbé édeset szeretnék.",
+      "transliteration": "Ma VALami KÖVésbé Édeset szeretnék.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Could I get a small sample platter?",
+      "hungarian": "Kaphatok egy mini kóstolót vegyesen?",
+      "transliteration": "KAPHAtok egy MINI KÓSTolót VEgyeSen?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Is there a gluten-free bread option?",
+      "hungarian": "Van gluténmentes kenyér vagy pékáru?",
+      "transliteration": "Van gluténMENTes KENyer vagy PÉKáru?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "I need a flu shot, where?",
+      "hungarian": "Szeretnék influenzaoltást, hol lehet kérni?",
+      "transliteration": "Szeretnék inFLUenzaoltsT-t, hol leHet kérni?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Do you have walk-in appointments?",
+      "hungarian": "Van sürgős bejárás, fogadnak rendelés nélkül is?",
+      "transliteration": "Van sürGŐs bejáRÁS, fogadnak renDElés nélkÜl is?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Can I see a specialist today?",
+      "hungarian": "Ma tudok szakrendelésre menni?",
+      "transliteration": "Ma tudok SZAKrendelésre MENni?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Do you sell over-the-counter meds?",
+      "hungarian": "Van recept nélküli gyógyszer is?",
+      "transliteration": "Van reCEPT nélküli GYÓgyszer is?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "What interactions does it have?",
+      "hungarian": "Milyen gyógyszerkölcsönhatásai vannak?",
+      "transliteration": "MIlyen gyógyszerKÖLcsönhatásai VAnnak?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Can you check my heart rate?",
+      "hungarian": "Meg tudják mérni a pulzusomat?",
+      "transliteration": "Meg tudJÁK mérni a PULzusomat?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Do you have a blood sugar test?",
+      "hungarian": "Van lehetőség vércukor-mérésre?",
+      "transliteration": "Van leHetőség VÉrcukor-méRÉSre?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Thank you for your patience with me.",
+      "hungarian": "Köszönöm, hogy türelmes voltál velem.",
+      "transliteration": "KOSZONOM, hogy TURelmes VOLTAL velem.",
+      "category": "Gratitude",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "I’m grateful you showed up on time.",
+      "hungarian": "Hálás vagyok, hogy pontosan megjelentél.",
+      "transliteration": "HALAS vagyok, hogy PONtosan MEGjelentel.",
+      "category": "Gratitude",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Thanks for listening to the details.",
+      "hungarian": "Köszönöm, hogy végighallgattad a részleteket.",
+      "transliteration": "KOSZONOM, hogy vegiGHALLgatTAD a RESZleteket.",
+      "category": "Gratitude",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Thank you for backing me up today.",
+      "hungarian": "Köszönöm, hogy ma is kiálltál mellettem.",
+      "transliteration": "KOSZONOM, hogy MA is KIAlltAL TEMMEL.",
+      "category": "Gratitude",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "I really appreciate your honest check-in.",
+      "hungarian": "Nagyon értékelem az őszinte érdeklődésedet.",
+      "transliteration": "NAGyon ERTEkelem az OHSZinte ERDeklodeseDET.",
+      "category": "Gratitude",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Thanks for making me feel understood.",
+      "hungarian": "Köszönöm, hogy úgy érezhettem, hogy értesz.",
+      "transliteration": "KOSZONOM, hogy UGY EZEZhettem, hogy ERTesz.",
+      "category": "Gratitude",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "I’m thankful for your calm reassurance.",
+      "hungarian": "Hálás vagyok a nyugodt megnyugtatásodért.",
+      "transliteration": "HALAS vagyok a NYUgodt MEGnyugtatAsodERT.",
+      "category": "Gratitude",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "I start with a warm stretch",
+      "hungarian": "Először finoman átmozgatok, melegítem a testem.",
+      "transliteration": "ELOszor finoman ATmozgatok, MElegitem a testem.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "I open the curtains for daylight",
+      "hungarian": "Félrehúzom a függönyt, bejön a fény.",
+      "transliteration": "FELrehuzom a FUggonyt, BEjon a feny.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "I brush my teeth, then floss",
+      "hungarian": "Megmosom a fogam, aztán fogselymezek.",
+      "transliteration": "MEgmosom a FOGam, AZtan fogselymezek.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "I take my meds with water",
+      "hungarian": "Beveszem a gyógyszert, egy korty vízzel.",
+      "transliteration": "BeVESZEM a GYOGyszert, egy KORTY vizzel.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "I tie my shoes, calmly",
+      "hungarian": "Kötöm a cipőmet, közben lassítok.",
+      "transliteration": "KOTom a CIpőmet, KOhzben LASSITok.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "I check my keys before leaving",
+      "hungarian": "Gyorsan megnézem, megvan-e a kulcsom.",
+      "transliteration": "GYorsan MEgnezem, MEgvan-e a KULCSom.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "I lock the door twice, just once",
+      "hungarian": "Még egyszer ránézek, jól zár-e az ajtó.",
+      "transliteration": "MegEgszer ranezek, JOl zar-e az AJto.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "I’m still thinking, take your time.",
+      "hungarian": "Még gondolkodom, csak vegyél egy kis időt.",
+      "transliteration": "Meg GONDOLKODOM, CSAK VEDD el egy kis IDŐT.",
+      "category": "Patience",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Thanks, I’ll wait for the right moment.",
+      "hungarian": "Köszönöm, várok a megfelelő pillanatig.",
+      "transliteration": "KÖSZÖNÖM, VÁROK a MÉGFELELŐ pillaNAtiG.",
+      "category": "Patience",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "No rush, I understand.",
+      "hungarian": "Nincs sietség, értem.",
+      "transliteration": "NINCS SIEsTÉG, ÉRTEM.",
+      "category": "Patience",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Let’s pause, I need clarity.",
+      "hungarian": "Álljunk meg egy kicsit, tisztán kell látnom.",
+      "transliteration": "ÁLLjunk meg EGY kicsit, TISZTÁN kell látnom.",
+      "category": "Patience",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "I can listen longer than you think.",
+      "hungarian": "Hosszabban is tudok figyelni, mint gondolod.",
+      "transliteration": "HOsszabban is TUDOK figyelni, mint gonDOLOD.",
+      "category": "Patience",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Stay with me, we’ll get there.",
+      "hungarian": "Tarts velem, odaérünk, nyugi.",
+      "transliteration": "TARTS VELEM, ODAÉRÜNK, NyuGi.",
+      "category": "Patience",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Let’s do it when we’re both ready.",
+      "hungarian": "Akkor csináljuk, amikor mindketten készen állunk.",
+      "transliteration": "AKKOR CSiNÁLJUK, amikor mindketten KÉSZEN állunk.",
+      "category": "Patience",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Thanks for apologizing, I accept it.",
+      "hungarian": "Köszönöm, hogy bocsánatot kérsz, elfogadom.",
+      "transliteration": "Koszonom, hogy bocsaNATOT kerSZ, elFOgadom.",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "I can forgive without forgetting everything.",
+      "hungarian": "Meg tudok bocsátani anélkül, hogy mindent elfelejtenék.",
+      "transliteration": "Meg TUdok bocsATani aNELkul, hogy MINdent elFElejtenek.",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "I forgive you, and I won't rehash it.",
+      "hungarian": "Megbocsátok neked, és nem veszem újra elő.",
+      "transliteration": "MegBOcsatok neKED, es nem VEszem Ujra ELO.",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "I choose forgiveness, not pretending it's fine.",
+      "hungarian": "Bocsánatot választok, nem azt, hogy minden rendben van.",
+      "transliteration": "BocSAbatot váLASZtok, nem azt, hogy minDEN rendBEN van.",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "I forgive you, and I heal myself.",
+      "hungarian": "Me gbocsátok neked, és magamat is gyógyítom.",
+      "transliteration": "MegBOcsatok neKED, es MA-gamat is GYOgyiTOM.",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "I forgive you, even if trust takes time.",
+      "hungarian": "Megbocsátok neked, még ha a bizalom időbe is telik.",
+      "transliteration": "MegBOcsatok neKED, meg ha a biZAlom IDObe is teLIK.",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "I forgive you, and I stop chasing answers.",
+      "hungarian": "Megbocsátok neked, és abbahagyom a válaszkeresést.",
+      "transliteration": "MegBOcsatok neKED, es abBAhaGYO m a VAlaszkerESEst.",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Who remembers where the crayons are?",
+      "hungarian": "Ki emlékszik, hol vannak a zsírkréták?",
+      "transliteration": "Ki EMlékszik, hol VANnak a zsírkrÉták?",
+      "category": "Family & Home",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "I’ll pack your lunch, okay?",
+      "hungarian": "Összepakolom neked az ebédet, jó?",
+      "transliteration": "Összepakolom neked AZ ebédet, jó?",
+      "category": "Family & Home",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Can we switch rooms for the quiet?",
+      "hungarian": "Át tudjuk cserélni a szobát, a csend miatt?",
+      "transliteration": "Át TUDjuk cserélni a SZObát, a Csend Mİatt?",
+      "category": "Family & Home",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Dinner smells great, thank you.",
+      "hungarian": "Nagyon finom a vacsora illata, köszi.",
+      "transliteration": "NaGYon finom a VACsora ILata, KÖszi.",
+      "category": "Family & Home",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Let’s get the kids to shower now.",
+      "hungarian": "Segítek, tusoljanak a gyerekek most.",
+      "transliteration": "Segítek, TUsoljanak a gyeRekek MOST.",
+      "category": "Family & Home",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Can you fix that loose cabinet knob?",
+      "hungarian": "Meg tudod csinálni azt a kilazult szekrénygombot?",
+      "transliteration": "Meg TUDod csinálni azt a kiLAzult szekRénygombot?",
+      "category": "Family & Home",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Do we have enough dish soap?",
+      "hungarian": "Van még elég mosogatószer?",
+      "transliteration": "VAN még eLÉg moSOGatószer?",
+      "category": "Family & Home",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Where is the nearest tram stop?",
+      "hungarian": "Hol van a legközelebbi villamosmegálló?",
+      "transliteration": "Hol VAN a legKÖZELEBBI VILLAMOSmegálló?",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Which route goes to the airport?",
+      "hungarian": "Melyik járat megy a repülőtérre?",
+      "transliteration": "MElyik JÁRAT MEGY a REPÜLŐTÉRRE?",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Is there a direct bus, no transfers?",
+      "hungarian": "Van közvetlen busz átszállás nélkül?",
+      "transliteration": "Van KÖZvetlen BUSZ ÁTszállás nélkül?",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Which side of the street should I take?",
+      "hungarian": "Melyik oldalon kell mennem?",
+      "transliteration": "MElyik OLdalon kell MENnem?",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "What’s the best route at rush hour?",
+      "hungarian": "Mi a legjobb útvonal csúcsidőben?",
+      "transliteration": "Mi a LEGjobb ÚTVonal CSÚcsidőben?",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Where can I catch the night bus?",
+      "hungarian": "Hol szállhatok fel az éjszakai buszra?",
+      "transliteration": "Hol SZÁLLhatok fel az ÉJSZAKAI buszra?",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-01T17:03:54.205728"
+    },
+    {
+      "english": "Is there a route avoiding stairs?",
+      "hungarian": "Van olyan útvonal, ami elkerüli a lépcsőt?",
+      "transliteration": "Van Olyan ÚTVonal, ami elKERÜLI a LÉpcsőt?",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-01T17:03:54.205728"
     }
   ],
-  "last_updated": "2026-12-31T16:58:26.406553"
+  "last_updated": "2027-01-01T17:03:54.205728"
 }
